@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>华为 AI 岗笔试 · 刷题</title>
+<style>
+  :root{ --red:#c7000b; --red2:#e60012; --bg:#f5f6f8; --card:#fff; --line:#e6e8eb;
+         --green:#1aab40; --green-bg:#eafaef; --rbg:#fdecec; --muted:#8a9099; --txt:#222; }
+  *{ box-sizing:border-box; }
+  body{ margin:0; font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+        background:var(--bg); color:var(--txt); line-height:1.65; }
+  header{ background:linear-gradient(135deg,var(--red),var(--red2)); color:#fff; padding:14px 18px;
+          position:sticky; top:0; z-index:10; display:flex; align-items:center; gap:12px;
+          box-shadow:0 2px 8px rgba(0,0,0,.12); }
+  header h1{ font-size:17px; margin:0; font-weight:600; flex:1; }
+  header .btn{ background:rgba(255,255,255,.18); border:1px solid rgba(255,255,255,.35);
+        color:#fff; border-radius:8px; padding:6px 12px; font-size:13px; cursor:pointer; }
+  header .btn:hover{ background:rgba(255,255,255,.3); }
+  .wrap{ max-width:820px; margin:0 auto; padding:16px; }
+  /* 首页 */
+  .hint{ color:var(--muted); font-size:13px; margin:2px 0 16px; }
+  .board{ background:var(--card); border:1px solid var(--line); border-radius:14px;
+          padding:14px 16px; margin-bottom:14px; box-shadow:0 1px 3px rgba(0,0,0,.04); }
+  .board-h{ display:flex; align-items:center; cursor:pointer; }
+  .board-h .name{ font-size:16px; font-weight:600; flex:1; }
+  .board-h .cnt{ color:var(--red); font-weight:700; font-size:14px; margin-right:8px; }
+  .board-h .go{ color:var(--muted); font-size:13px; }
+  .subs{ display:flex; flex-wrap:wrap; gap:8px; margin-top:12px; }
+  .chip{ background:#f2f3f5; border:1px solid var(--line); border-radius:20px;
+         padding:5px 13px; font-size:13px; cursor:pointer; transition:.15s; }
+  .chip:hover{ background:var(--rbg); border-color:var(--red); color:var(--red); }
+  .chip .n{ color:var(--muted); margin-left:4px; }
+  .allbtn{ display:block; width:100%; background:var(--red); color:#fff; border:none;
+        border-radius:12px; padding:14px; font-size:15px; font-weight:600; cursor:pointer; margin-bottom:14px; }
+  /* 刷题 */
+  .toolbar{ display:flex; align-items:center; gap:10px; margin-bottom:14px; flex-wrap:wrap; }
+  .toolbar .prog{ font-size:14px; color:var(--muted); flex:1; }
+  .toggle{ display:inline-flex; align-items:center; gap:6px; font-size:13px; cursor:pointer;
+           user-select:none; background:var(--card); border:1px solid var(--line); border-radius:8px; padding:6px 11px; }
+  .toggle.on{ border-color:var(--red); color:var(--red); background:var(--rbg); }
+  .qcard{ background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px;
+          box-shadow:0 1px 3px rgba(0,0,0,.05); }
+  .meta{ display:flex; gap:8px; align-items:center; font-size:12px; color:var(--muted); margin-bottom:10px; flex-wrap:wrap; }
+  .tag{ background:#f2f3f5; border-radius:6px; padding:2px 8px; }
+  .tag.t{ background:var(--rbg); color:var(--red); }
+  .stem{ font-size:16px; font-weight:500; margin-bottom:14px; white-space:pre-wrap; }
+  .opt{ border:1.5px solid var(--line); border-radius:10px; padding:11px 14px; margin-bottom:10px;
+        cursor:pointer; display:flex; gap:10px; transition:.12s; font-size:15px; }
+  .opt:hover{ border-color:#bbb; }
+  .opt .k{ font-weight:700; color:var(--muted); min-width:18px; }
+  .opt.sel{ border-color:var(--red); background:var(--rbg); }
+  .opt.correct{ border-color:var(--green); background:var(--green-bg); }
+  .opt.wrong{ border-color:var(--red2); background:var(--rbg); }
+  .opt .mk{ margin-left:auto; font-weight:700; }
+  .opt.correct .mk{ color:var(--green); } .opt.wrong .mk{ color:var(--red2); }
+  .reveal{ margin-top:14px; }
+  .showbtn{ background:#fff; border:1.5px solid var(--red); color:var(--red); border-radius:10px;
+            padding:9px 16px; font-size:14px; cursor:pointer; font-weight:600; }
+  .ans{ background:var(--green-bg); border-left:4px solid var(--green); border-radius:0 8px 8px 0;
+        padding:11px 14px; margin-top:12px; font-size:14.5px; }
+  .ans b{ color:var(--green); }
+  .ans .ex{ color:#444; margin-top:5px; }
+  .ans.warn{ background:#fff8e6; border-color:#e6a700; } .ans.warn b{ color:#b07b00; }
+  pre{ background:#1e1e1e; color:#e6e6e6; border-radius:10px; padding:14px; overflow:auto;
+       font-size:13px; line-height:1.5; font-family:"SF Mono",Consolas,Monaco,monospace; }
+  .nav{ display:flex; gap:10px; margin-top:16px; }
+  .nav button{ flex:1; background:var(--card); border:1px solid var(--line); border-radius:10px;
+        padding:12px; font-size:15px; cursor:pointer; font-weight:500; }
+  .nav button:disabled{ opacity:.4; cursor:default; }
+  .nav button.primary{ background:var(--red); color:#fff; border:none; }
+  .sheet{ display:flex; flex-wrap:wrap; gap:7px; margin-top:16px; }
+  .sheet .c{ width:34px; height:34px; border-radius:8px; border:1px solid var(--line); background:#fff;
+        display:flex; align-items:center; justify-content:center; font-size:13px; cursor:pointer; }
+  .sheet .c.cur{ border-color:var(--red); color:var(--red); font-weight:700; }
+  .sheet .c.done{ background:#eef; } .sheet .c.ok{ background:var(--green-bg); border-color:var(--green); }
+  .sheet .c.no{ background:var(--rbg); border-color:var(--red2); }
+  /* 收藏 */
+  .star{ margin-left:auto; cursor:pointer; color:var(--muted); font-size:13px; user-select:none;
+         border:1px solid var(--line); border-radius:8px; padding:3px 11px; background:#fff; white-space:nowrap; }
+  .star.on{ color:#e6a700; border-color:#e6a700; background:#fff8e6; }
+  .favbtn{ display:block; width:100%; background:#fff8e6; color:#b07b00; border:1px solid #e6c766;
+           border-radius:12px; padding:13px; font-size:15px; font-weight:600; cursor:pointer; margin-bottom:14px; }
+  .subhead{ font-size:13px; color:var(--muted); margin:14px 0 8px; font-weight:600; }
+  .favrow{ display:flex; gap:10px; padding:11px 13px; border:1px solid var(--line); border-radius:10px;
+           margin-bottom:8px; cursor:pointer; align-items:flex-start; background:#fff; }
+  .favrow:hover{ border-color:var(--red); background:var(--rbg); }
+  .favrow .id{ color:var(--red); font-size:12px; font-weight:700; white-space:nowrap; padding-top:2px; }
+  .favrow .s{ font-size:14px; color:#333; flex:1; }
+  .favrow .x{ color:#e6a700; font-size:16px; }
+  .empty{ text-align:center; color:var(--muted); padding:60px 16px; font-size:15px; line-height:2; }
+  .hide{ display:none; }
+</style>
+</head>
+<body>
+<header>
+  <h1 id="title">华为 AI 岗笔试 · 刷题</h1>
+  <button class="btn" id="homeBtn" onclick="goHome()" style="display:none">← 知识点</button>
+</header>
+<div class="wrap">
+  <!-- 首页 -->
+  <div id="home">
+    <p class="hint">数据：8 场华为 AI 岗真题（160 单选 + 16 编程）。选择知识点开始刷题；刷题时可一键显示/隐藏答案。</p>
+    <button class="allbtn" onclick="start('all')">📚 全部真题（160 单选）</button>
+    <button class="favbtn" onclick="showFavs()">⭐ 我的收藏（<span id="favN">0</span>）</button>
+    <div id="boards"></div>
+  </div>
+  <!-- 收藏夹 -->
+  <div id="favs" class="hide"></div>
+  <!-- 刷题 -->
+  <div id="quiz" class="hide">
+    <div class="toolbar">
+      <span class="prog" id="prog"></span>
+      <span class="toggle" id="randToggle" onclick="toggleRandom()">🔀 顺序</span>
+      <span class="toggle" id="ansToggle" onclick="toggleAns()">👁 答案：隐藏</span>
+    </div>
+    <div id="qbox"></div>
+    <div class="nav">
+      <button id="prev" onclick="move(-1)">← 上一题</button>
+      <button id="next" class="primary" onclick="move(1)">下一题 →</button>
+    </div>
+    <div class="sheet" id="sheet"></div>
+  </div>
+</div>
+
+<script src="questions.js"></script>
+<script>
+const CHOICE = window.CHOICE || [], CODING = window.CODING || [];
+let pool = [], basePool = [], cur = 0, showAll = false;
+let randomMode = localStorage.getItem('nk_rand')==='1';   // 随机顺序（记忆）
+const picked = {};   // id -> 用户所选字母集合
+const shown = {};    // id -> 是否已显示答案
+let favs = new Set(JSON.parse(localStorage.getItem('nk_favs')||'[]'));  // 收藏的题号
+let fromFav = false;                                  // 是否从收藏夹进入刷题
+const subKey = q => q.coding ? '' : (q.sub||'其他');
+function saveFavs(){ localStorage.setItem('nk_favs', JSON.stringify([...favs]));
+  const e=document.getElementById('favN'); if(e) e.textContent=favs.size; }
+function toggleFav(id){
+  favs.has(id) ? favs.delete(id) : favs.add(id); saveFavs();
+  if(!document.getElementById('favs').classList.contains('hide')) showFavs();
+  else render();
+}
+
+// ---------- 首页 ----------
+function buildHome(){
+  const byBoard = {};
+  CHOICE.forEach(q=>{ (byBoard[q.board]=byBoard[q.board]||{subs:{},all:[]}); byBoard[q.board].all.push(q);
+    (byBoard[q.board].subs[q.sub]=byBoard[q.board].subs[q.sub]||[]).push(q); });
+  let html = '';
+  Object.keys(byBoard).forEach(b=>{
+    const o = byBoard[b];
+    html += `<div class="board">
+      <div class="board-h" onclick="start('board','${esc(b)}')">
+        <span class="name">${b}</span><span class="cnt">${o.all.length} 题</span><span class="go">点击刷整板 ›</span>
+      </div><div class="subs">`;
+    Object.keys(o.subs).forEach(s=>{ if(!s) return;
+      html += `<span class="chip" onclick="event.stopPropagation();start('sub','${esc(b)}','${esc(s)}')">${s}<span class="n">${o.subs[s].length}</span></span>`; });
+    html += `</div></div>`;
+  });
+  // 编程题板块
+  html += `<div class="board"><div class="board-h" onclick="start('coding')">
+      <span class="name">编程真题</span><span class="cnt">${CODING.length} 题</span><span class="go">看题 + 思路/代码 ›</span>
+    </div></div>`;
+  document.getElementById('boards').innerHTML = html;
+  document.getElementById('favN').textContent = favs.size;
+}
+function esc(s){ return String(s).replace(/'/g,"\\'"); }
+
+// ---------- 进入刷题 ----------
+function start(mode, b, s){
+  let arr, title;
+  if(mode==='all'){ arr=CHOICE.slice(); title='全部真题'; }
+  else if(mode==='board'){ arr=CHOICE.filter(q=>q.board===b); title=b; }
+  else if(mode==='sub'){ arr=CHOICE.filter(q=>q.board===b && q.sub===s); title=s; }
+  else if(mode==='coding'){ arr=CODING.map(q=>({...q, coding:true})); title='编程真题'; }
+  openPractice(arr, title, null, false);
+}
+// 统一进入刷题：arr=题目数组，startId=指定起始题号(可空)，fav=是否来自收藏夹
+function openPractice(arr, title, startId, fav){
+  basePool = arr.slice(); fromFav = !!fav;
+  applyOrder();                                  // 按随机/顺序生成 pool，cur=0
+  if(startId){ const k=pool.findIndex(q=>q.id===startId); if(k>=0) cur=k; }
+  document.getElementById('home').classList.add('hide');
+  document.getElementById('favs').classList.add('hide');
+  document.getElementById('quiz').classList.remove('hide');
+  document.getElementById('homeBtn').style.display='';
+  document.getElementById('title').textContent = title;
+  syncRandomBtn();
+  render();
+}
+function applyOrder(){ pool = randomMode ? shuffle(basePool.slice()) : basePool.slice(); cur = 0; }
+function shuffle(a){ for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; }
+function toggleRandom(){
+  randomMode = !randomMode; localStorage.setItem('nk_rand', randomMode?'1':'0');
+  applyOrder(); syncRandomBtn(); render();      // 重新洗牌并回到第 1 题
+}
+function syncRandomBtn(){
+  const t=document.getElementById('randToggle'); if(!t) return;
+  t.classList.toggle('on', randomMode);
+  t.textContent = randomMode ? '🔀 随机：开' : '🔀 顺序';
+}
+// 只刷收藏夹：把全部收藏（跨知识点）放一起刷
+function startAllFavs(){
+  const all=[...CHOICE, ...CODING.map(c=>({...c,coding:true}))];
+  const arr=all.filter(q=>favs.has(q.id));
+  if(!arr.length) return;
+  openPractice(arr, '⭐ 全部收藏', null, true);
+}
+function goHome(){
+  // 从「收藏夹刷题」返回时，先回到收藏夹
+  if(fromFav && !document.getElementById('quiz').classList.contains('hide')){ fromFav=false; showFavs(); return; }
+  fromFav=false;
+  document.getElementById('quiz').classList.add('hide');
+  document.getElementById('favs').classList.add('hide');
+  document.getElementById('home').classList.remove('hide');
+  document.getElementById('homeBtn').style.display='none';
+  document.getElementById('title').textContent='华为 AI 岗笔试 · 刷题';
+  buildHome();
+  window.scrollTo(0,0);
+}
+
+// ---------- 收藏夹（按知识点分组） ----------
+function showFavs(){
+  document.getElementById('home').classList.add('hide');
+  document.getElementById('quiz').classList.add('hide');
+  document.getElementById('favs').classList.remove('hide');
+  document.getElementById('homeBtn').style.display='';
+  document.getElementById('title').textContent='⭐ 我的收藏';
+  const all=[...CHOICE, ...CODING.map(c=>({...c,coding:true}))];
+  const favList=all.filter(q=>favs.has(q.id));
+  const box=document.getElementById('favs');
+  if(!favList.length){
+    box.innerHTML='<div class="empty">还没有收藏题目 🤍<br>刷题时点题目右上角「☆ 收藏」即可加入这里。</div>';
+    window.scrollTo(0,0); return;
+  }
+  const g={};
+  favList.forEach(q=>{ const b=q.board,s=subKey(q); (g[b]=g[b]||{}); (g[b][s]=g[b][s]||[]).push(q); });
+  let html=`<button class="favbtn" onclick="startAllFavs()">▶ 一起刷全部收藏（${favList.length} 题）</button>`;
+  Object.keys(g).forEach(b=>{
+    const cnt=Object.values(g[b]).reduce((a,x)=>a+x.length,0);
+    html+=`<div class="board"><div class="board-h"><span class="name">${b}</span><span class="cnt">${cnt} 题</span></div>`;
+    Object.keys(g[b]).forEach(s=>{
+      if(s) html+=`<div class="subhead">${s}（${g[b][s].length}）</div>`;
+      g[b][s].forEach((q,i)=>{
+        const stem=(q.coding?q.name:q.stem)||'';
+        html+=`<div class="favrow" onclick="startFav('${esc(b)}','${esc(s)}','${q.id}')">
+          <span class="id">${q.id}</span>
+          <span class="s">${esch(stem.slice(0,64))}${stem.length>64?'…':''}</span>
+          <span class="x" title="取消收藏" onclick="event.stopPropagation();toggleFav('${q.id}')">★</span></div>`;
+      });
+    });
+    html+=`</div>`;
+  });
+  box.innerHTML=html; window.scrollTo(0,0);
+}
+function startFav(b,s,id){
+  const all=[...CHOICE, ...CODING.map(c=>({...c,coding:true}))];
+  const arr=all.filter(q=>favs.has(q.id) && q.board===b && subKey(q)===s);
+  if(!arr.length){ showFavs(); return; }
+  openPractice(arr, '⭐ '+(s||b), id, true);
+}
+
+// ---------- 显示/隐藏答案 ----------
+function toggleAns(){
+  showAll = !showAll;
+  const t = document.getElementById('ansToggle');
+  t.classList.toggle('on', showAll);
+  t.textContent = showAll ? '👁 答案：显示' : '👁 答案：隐藏';
+  render();
+}
+function showOne(id){ shown[id]=true; render(); }
+
+// ---------- 渲染当前题 ----------
+function render(){
+  const q = pool[cur];
+  document.getElementById('prog').textContent = `第 ${cur+1} / ${pool.length} 题`;
+  document.getElementById('qbox').innerHTML = q.coding ? renderCoding(q) : renderChoice(q);
+  document.getElementById('prev').disabled = cur===0;
+  document.getElementById('next').disabled = cur===pool.length-1;
+  buildSheet();
+}
+
+function renderChoice(q){
+  const reveal = showAll || shown[q.id];
+  const sel = picked[q.id] || new Set();
+  const typeLabel = q.type==='multi'?'不定项':q.type==='open'?'计算':'单选';
+  const faved = favs.has(q.id);
+  let h = `<div class="qcard"><div class="meta"><span class="tag t">${typeLabel}</span>
+      <span class="tag">${q.id}</span><span>${q.board} · ${q.sub||''}</span>
+      <span class="star ${faved?'on':''}" onclick="toggleFav('${q.id}')">${faved?'★ 已收藏':'☆ 收藏'}</span></div>
+      <div class="stem">${esch(q.stem)}</div>`;
+  q.options.forEach(([k,txt])=>{
+    let cls='opt', mk='';
+    if(reveal){
+      const isC = q.correct.includes(k);
+      if(isC){ cls+=' correct'; mk='✓'; }
+      else if(sel.has(k)){ cls+=' wrong'; mk='✗'; }
+    } else if(sel.has(k)) cls+=' sel';
+    h += `<div class="${cls}" onclick="pick('${q.id}','${k}','${q.type}')">
+        <span class="k">${k}</span><span>${esch(txt)}</span><span class="mk">${mk}</span></div>`;
+  });
+  h += `<div class="reveal">`;
+  if(!reveal){
+    h += `<button class="showbtn" onclick="showOne('${q.id}')">显示答案</button>`;
+  } else {
+    const warn = /存疑|⚠/.test(q.answer+q.explain);
+    h += `<div class="ans${warn?' warn':''}"><b>答案：${esch(q.answer)}</b>${q.explain? `<div class="ex">${esch(q.explain)}</div>`:''}</div>`;
+  }
+  h += `</div></div>`;
+  return h;
+}
+function renderCoding(q){
+  const reveal = showAll || shown[q.id];
+  const faved = favs.has(q.id);
+  let h = `<div class="qcard"><div class="meta"><span class="tag t">编程</span>
+      <span class="tag">${q.id}</span><span>考点：${q.kp}</span>
+      <span class="star ${faved?'on':''}" onclick="toggleFav('${q.id}')">${faved?'★ 已收藏':'☆ 收藏'}</span></div>
+      <div class="stem"><b>${esch(q.name)}</b>\n${esch(q.statement)}</div>
+      <div class="reveal">`;
+  if(!reveal) h += `<button class="showbtn" onclick="showOne('${q.id}')">显示思路 / 参考代码</button>`;
+  else{
+    if(q.approach) h += `<div class="ans"><b>思路</b><div class="ex">${esch(q.approach)}</div></div>`;
+    if(q.code) h += `<pre>${esch(q.code)}</pre>`;
+    else h += `<div class="ans warn"><b>参考代码待补</b></div>`;
+  }
+  h += `</div></div>`;
+  return h;
+}
+function esch(s){ return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+
+// ---------- 答题交互 ----------
+function pick(id, k, type){
+  if(showAll || shown[id]) return;          // 已显示答案则锁定
+  const set = picked[id] || (picked[id]=new Set());
+  if(type==='multi'){ set.has(k)?set.delete(k):set.add(k); }
+  else { set.clear(); set.add(k); }
+  render();
+}
+function move(d){ const n=cur+d; if(n>=0&&n<pool.length){ cur=n; render(); window.scrollTo(0,0);} }
+
+// ---------- 答题卡 ----------
+function buildSheet(){
+  let h='';
+  pool.forEach((q,i)=>{
+    let cls='c'; if(i===cur) cls+=' cur';
+    if(!q.coding && (showAll||shown[q.id]) && q.correct.length){
+      const sel=[...(picked[q.id]||[])].sort().join('');
+      const cor=[...q.correct].sort().join('');
+      if(picked[q.id]&&picked[q.id].size) cls+= (sel===cor?' ok':' no');
+    } else if(picked[q.id]&&picked[q.id].size) cls+=' done';
+    h+=`<div class="${cls}" onclick="jump(${i})">${i+1}</div>`;
+  });
+  document.getElementById('sheet').innerHTML=h;
+}
+function jump(i){ cur=i; render(); window.scrollTo(0,0); }
+
+buildHome();
+</script>
+</body>
+</html>
