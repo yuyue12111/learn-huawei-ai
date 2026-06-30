@@ -1,7 +1,8 @@
-// 自动生成 by build_questions.py，请勿手改；改题请改 .md 后重跑
+// 自动生成 by build_questions.py，请勿手改；改题请改对应 .md 后重跑
 window.CHOICE = [
  {
   "id": "4/23-9",
+  "source": "真题",
   "board": "板块一　大模型 / LLM",
   "sub": "注意力机制与变体",
   "type": "single",
@@ -32,6 +33,7 @@ window.CHOICE = [
  },
  {
   "id": "4/23-10",
+  "source": "真题",
   "board": "板块一　大模型 / LLM",
   "sub": "注意力机制与变体",
   "type": "single",
@@ -62,6 +64,7 @@ window.CHOICE = [
  },
  {
   "id": "4/08-10",
+  "source": "真题",
   "board": "板块一　大模型 / LLM",
   "sub": "注意力机制与变体",
   "type": "single",
@@ -92,6 +95,7 @@ window.CHOICE = [
  },
  {
   "id": "3/14-16",
+  "source": "真题",
   "board": "板块一　大模型 / LLM",
   "sub": "注意力机制与变体",
   "type": "multi",
@@ -124,6 +128,7 @@ window.CHOICE = [
  },
  {
   "id": "2/04-19",
+  "source": "真题",
   "board": "板块一　大模型 / LLM",
   "sub": "注意力机制与变体",
   "type": "multi",
@@ -156,6 +161,7 @@ window.CHOICE = [
  },
  {
   "id": "2/04-8",
+  "source": "真题",
   "board": "板块一　大模型 / LLM",
   "sub": "注意力机制与变体",
   "type": "single",
@@ -186,6 +192,7 @@ window.CHOICE = [
  },
  {
   "id": "4/22-4",
+  "source": "真题",
   "board": "板块一　大模型 / LLM",
   "sub": "推理优化（KV Cache / 量化 / 并行 / 服务）",
   "type": "single",
@@ -216,6 +223,7 @@ window.CHOICE = [
  },
  {
   "id": "4/22-6",
+  "source": "真题",
   "board": "板块一　大模型 / LLM",
   "sub": "推理优化（KV Cache / 量化 / 并行 / 服务）",
   "type": "single",
@@ -246,6 +254,7 @@ window.CHOICE = [
  },
  {
   "id": "4/22-8",
+  "source": "真题",
   "board": "板块一　大模型 / LLM",
   "sub": "推理优化（KV Cache / 量化 / 并行 / 服务）",
   "type": "single",
@@ -276,6 +285,7 @@ window.CHOICE = [
  },
  {
   "id": "4/22-20",
+  "source": "真题",
   "board": "板块一　大模型 / LLM",
   "sub": "推理优化（KV Cache / 量化 / 并行 / 服务）",
   "type": "multi",
@@ -307,6 +317,7 @@ window.CHOICE = [
  },
  {
   "id": "4/15-1",
+  "source": "真题",
   "board": "板块一　大模型 / LLM",
   "sub": "推理优化（KV Cache / 量化 / 并行 / 服务）",
   "type": "single",
@@ -337,6 +348,7 @@ window.CHOICE = [
  },
  {
   "id": "4/15-13",
+  "source": "真题",
   "board": "板块一　大模型 / LLM",
   "sub": "推理优化（KV Cache / 量化 / 并行 / 服务）",
   "type": "single",
@@ -367,6 +379,7 @@ window.CHOICE = [
  },
  {
   "id": "4/23-1",
+  "source": "真题",
   "board": "板块一　大模型 / LLM",
   "sub": "推理优化（KV Cache / 量化 / 并行 / 服务）",
   "type": "single",
@@ -397,6 +410,7 @@ window.CHOICE = [
  },
  {
   "id": "4/23-8",
+  "source": "真题",
   "board": "板块一　大模型 / LLM",
   "sub": "推理优化（KV Cache / 量化 / 并行 / 服务）",
   "type": "single",
@@ -427,6 +441,7 @@ window.CHOICE = [
  },
  {
   "id": "4/23-12",
+  "source": "真题",
   "board": "板块一　大模型 / LLM",
   "sub": "推理优化（KV Cache / 量化 / 并行 / 服务）",
   "type": "single",
@@ -457,6 +472,7 @@ window.CHOICE = [
  },
  {
   "id": "4/23-16",
+  "source": "真题",
   "board": "板块一　大模型 / LLM",
   "sub": "推理优化（KV Cache / 量化 / 并行 / 服务）",
   "type": "multi",
@@ -489,6 +505,7 @@ window.CHOICE = [
  },
  {
   "id": "4/23-18",
+  "source": "真题",
   "board": "板块一　大模型 / LLM",
   "sub": "推理优化（KV Cache / 量化 / 并行 / 服务）",
   "type": "multi",
@@ -521,6 +538,7 @@ window.CHOICE = [
  },
  {
   "id": "4/08-8",
+  "source": "真题",
   "board": "板块一　大模型 / LLM",
   "sub": "推理优化（KV Cache / 量化 / 并行 / 服务）",
   "type": "single",
@@ -551,6 +569,7 @@ window.CHOICE = [
  },
  {
   "id": "4/08-20",
+  "source": "真题",
   "board": "板块一　大模型 / LLM",
   "sub": "推理优化（KV Cache / 量化 / 并行 / 服务）",
   "type": "multi",
@@ -582,6 +601,7 @@ window.CHOICE = [
  },
  {
   "id": "4/08-16",
+  "source": "真题",
   "board": "板块一　大模型 / LLM",
   "sub": "训练范式（RLHF / LoRA / SFT / 预训练）",
   "type": "multi",
@@ -614,6 +634,7 @@ window.CHOICE = [
  },
  {
   "id": "3/14-3",
+  "source": "真题",
   "board": "板块一　大模型 / LLM",
   "sub": "训练范式（RLHF / LoRA / SFT / 预训练）",
   "type": "single",
@@ -644,6 +665,7 @@ window.CHOICE = [
  },
  {
   "id": "3/14-14",
+  "source": "真题",
   "board": "板块一　大模型 / LLM",
   "sub": "训练范式（RLHF / LoRA / SFT / 预训练）",
   "type": "single",
@@ -674,6 +696,7 @@ window.CHOICE = [
  },
  {
   "id": "3/04-15",
+  "source": "真题",
   "board": "板块一　大模型 / LLM",
   "sub": "训练范式（RLHF / LoRA / SFT / 预训练）",
   "type": "single",
@@ -704,6 +727,7 @@ window.CHOICE = [
  },
  {
   "id": "3/04-9",
+  "source": "真题",
   "board": "板块一　大模型 / LLM",
   "sub": "训练范式（RLHF / LoRA / SFT / 预训练）",
   "type": "single",
@@ -734,6 +758,7 @@ window.CHOICE = [
  },
  {
   "id": "3/04-14",
+  "source": "真题",
   "board": "板块一　大模型 / LLM",
   "sub": "训练范式（RLHF / LoRA / SFT / 预训练）",
   "type": "single",
@@ -764,6 +789,7 @@ window.CHOICE = [
  },
  {
   "id": "3/04-16",
+  "source": "真题",
   "board": "板块一　大模型 / LLM",
   "sub": "训练范式（RLHF / LoRA / SFT / 预训练）",
   "type": "multi",
@@ -795,6 +821,7 @@ window.CHOICE = [
  },
  {
   "id": "1/07-5",
+  "source": "真题",
   "board": "板块一　大模型 / LLM",
   "sub": "训练范式（RLHF / LoRA / SFT / 预训练）",
   "type": "single",
@@ -825,6 +852,7 @@ window.CHOICE = [
  },
  {
   "id": "1/07-10",
+  "source": "真题",
   "board": "板块一　大模型 / LLM",
   "sub": "训练范式（RLHF / LoRA / SFT / 预训练）",
   "type": "single",
@@ -855,6 +883,7 @@ window.CHOICE = [
  },
  {
   "id": "3/14-1",
+  "source": "真题",
   "board": "板块一　大模型 / LLM",
   "sub": "Transformer 架构 / 参数量 / 基础",
   "type": "single",
@@ -885,6 +914,7 @@ window.CHOICE = [
  },
  {
   "id": "2/04-11",
+  "source": "真题",
   "board": "板块一　大模型 / LLM",
   "sub": "Transformer 架构 / 参数量 / 基础",
   "type": "single",
@@ -915,6 +945,7 @@ window.CHOICE = [
  },
  {
   "id": "2/04-14",
+  "source": "真题",
   "board": "板块一　大模型 / LLM",
   "sub": "Transformer 架构 / 参数量 / 基础",
   "type": "single",
@@ -945,6 +976,7 @@ window.CHOICE = [
  },
  {
   "id": "1/07-11",
+  "source": "真题",
   "board": "板块一　大模型 / LLM",
   "sub": "Transformer 架构 / 参数量 / 基础",
   "type": "single",
@@ -975,6 +1007,7 @@ window.CHOICE = [
  },
  {
   "id": "3/14-19",
+  "source": "真题",
   "board": "板块一　大模型 / LLM",
   "sub": "Transformer 架构 / 参数量 / 基础",
   "type": "multi",
@@ -1007,6 +1040,7 @@ window.CHOICE = [
  },
  {
   "id": "4/22-1",
+  "source": "真题",
   "board": "板块一　大模型 / LLM",
   "sub": "RAG / Agent / 多模态 / 评测",
   "type": "single",
@@ -1037,6 +1071,7 @@ window.CHOICE = [
  },
  {
   "id": "4/22-16",
+  "source": "真题",
   "board": "板块一　大模型 / LLM",
   "sub": "RAG / Agent / 多模态 / 评测",
   "type": "multi",
@@ -1069,6 +1104,7 @@ window.CHOICE = [
  },
  {
   "id": "4/15-7",
+  "source": "真题",
   "board": "板块一　大模型 / LLM",
   "sub": "RAG / Agent / 多模态 / 评测",
   "type": "single",
@@ -1099,6 +1135,7 @@ window.CHOICE = [
  },
  {
   "id": "4/15-10",
+  "source": "真题",
   "board": "板块一　大模型 / LLM",
   "sub": "RAG / Agent / 多模态 / 评测",
   "type": "single",
@@ -1129,6 +1166,7 @@ window.CHOICE = [
  },
  {
   "id": "4/23-7",
+  "source": "真题",
   "board": "板块一　大模型 / LLM",
   "sub": "RAG / Agent / 多模态 / 评测",
   "type": "single",
@@ -1159,6 +1197,7 @@ window.CHOICE = [
  },
  {
   "id": "4/23-17",
+  "source": "真题",
   "board": "板块一　大模型 / LLM",
   "sub": "RAG / Agent / 多模态 / 评测",
   "type": "multi",
@@ -1191,6 +1230,7 @@ window.CHOICE = [
  },
  {
   "id": "4/08-13",
+  "source": "真题",
   "board": "板块一　大模型 / LLM",
   "sub": "RAG / Agent / 多模态 / 评测",
   "type": "single",
@@ -1221,6 +1261,7 @@ window.CHOICE = [
  },
  {
   "id": "4/08-14",
+  "source": "真题",
   "board": "板块一　大模型 / LLM",
   "sub": "RAG / Agent / 多模态 / 评测",
   "type": "single",
@@ -1251,6 +1292,7 @@ window.CHOICE = [
  },
  {
   "id": "2/04-5",
+  "source": "真题",
   "board": "板块一　大模型 / LLM",
   "sub": "RAG / Agent / 多模态 / 评测",
   "type": "single",
@@ -1281,6 +1323,7 @@ window.CHOICE = [
  },
  {
   "id": "1/07-14",
+  "source": "真题",
   "board": "板块一　大模型 / LLM",
   "sub": "RAG / Agent / 多模态 / 评测",
   "type": "single",
@@ -1311,6 +1354,7 @@ window.CHOICE = [
  },
  {
   "id": "3/04-1",
+  "source": "真题",
   "board": "板块二　深度学习基础",
   "sub": "Transformer 与注意力基础",
   "type": "single",
@@ -1341,6 +1385,7 @@ window.CHOICE = [
  },
  {
   "id": "4/23-3",
+  "source": "真题",
   "board": "板块二　深度学习基础",
   "sub": "Transformer 与注意力基础",
   "type": "single",
@@ -1371,6 +1416,7 @@ window.CHOICE = [
  },
  {
   "id": "4/23-4",
+  "source": "真题",
   "board": "板块二　深度学习基础",
   "sub": "Transformer 与注意力基础",
   "type": "single",
@@ -1401,6 +1447,7 @@ window.CHOICE = [
  },
  {
   "id": "4/22-14",
+  "source": "真题",
   "board": "板块二　深度学习基础",
   "sub": "Transformer 与注意力基础",
   "type": "single",
@@ -1431,6 +1478,7 @@ window.CHOICE = [
  },
  {
   "id": "2/04-2",
+  "source": "真题",
   "board": "板块二　深度学习基础",
   "sub": "Transformer 与注意力基础",
   "type": "single",
@@ -1461,6 +1509,7 @@ window.CHOICE = [
  },
  {
   "id": "2/04-3",
+  "source": "真题",
   "board": "板块二　深度学习基础",
   "sub": "Transformer 与注意力基础",
   "type": "single",
@@ -1491,6 +1540,7 @@ window.CHOICE = [
  },
  {
   "id": "2/04-9",
+  "source": "真题",
   "board": "板块二　深度学习基础",
   "sub": "Transformer 与注意力基础",
   "type": "single",
@@ -1521,6 +1571,7 @@ window.CHOICE = [
  },
  {
   "id": "3/14-20",
+  "source": "真题",
   "board": "板块二　深度学习基础",
   "sub": "Transformer 与注意力基础",
   "type": "single",
@@ -1551,6 +1602,7 @@ window.CHOICE = [
  },
  {
   "id": "3/04-17",
+  "source": "真题",
   "board": "板块二　深度学习基础",
   "sub": "Transformer 与注意力基础",
   "type": "multi",
@@ -1583,6 +1635,7 @@ window.CHOICE = [
  },
  {
   "id": "1/07-8",
+  "source": "真题",
   "board": "板块二　深度学习基础",
   "sub": "Transformer 与注意力基础",
   "type": "single",
@@ -1613,6 +1666,7 @@ window.CHOICE = [
  },
  {
   "id": "4/15-4",
+  "source": "真题",
   "board": "板块二　深度学习基础",
   "sub": "激活函数与归一化",
   "type": "single",
@@ -1643,6 +1697,7 @@ window.CHOICE = [
  },
  {
   "id": "2/04-6",
+  "source": "真题",
   "board": "板块二　深度学习基础",
   "sub": "激活函数与归一化",
   "type": "single",
@@ -1673,6 +1728,7 @@ window.CHOICE = [
  },
  {
   "id": "4/23-11",
+  "source": "真题",
   "board": "板块二　深度学习基础",
   "sub": "激活函数与归一化",
   "type": "single",
@@ -1703,6 +1759,7 @@ window.CHOICE = [
  },
  {
   "id": "3/04-13",
+  "source": "真题",
   "board": "板块二　深度学习基础",
   "sub": "激活函数与归一化",
   "type": "single",
@@ -1733,6 +1790,7 @@ window.CHOICE = [
  },
  {
   "id": "4/08-6",
+  "source": "真题",
   "board": "板块二　深度学习基础",
   "sub": "激活函数与归一化",
   "type": "single",
@@ -1763,6 +1821,7 @@ window.CHOICE = [
  },
  {
   "id": "4/08-7",
+  "source": "真题",
   "board": "板块二　深度学习基础",
   "sub": "优化器与训练技巧",
   "type": "single",
@@ -1793,6 +1852,7 @@ window.CHOICE = [
  },
  {
   "id": "4/15-17",
+  "source": "真题",
   "board": "板块二　深度学习基础",
   "sub": "优化器与训练技巧",
   "type": "multi",
@@ -1825,6 +1885,7 @@ window.CHOICE = [
  },
  {
   "id": "4/08-18",
+  "source": "真题",
   "board": "板块二　深度学习基础",
   "sub": "优化器与训练技巧",
   "type": "multi",
@@ -1858,6 +1919,7 @@ window.CHOICE = [
  },
  {
   "id": "1/07-18",
+  "source": "真题",
   "board": "板块二　深度学习基础",
   "sub": "优化器与训练技巧",
   "type": "multi",
@@ -1891,6 +1953,7 @@ window.CHOICE = [
  },
  {
   "id": "1/07-20",
+  "source": "真题",
   "board": "板块二　深度学习基础",
   "sub": "优化器与训练技巧",
   "type": "multi",
@@ -1928,6 +1991,7 @@ window.CHOICE = [
  },
  {
   "id": "4/22-7",
+  "source": "真题",
   "board": "板块二　深度学习基础",
   "sub": "CNN",
   "type": "single",
@@ -1958,6 +2022,7 @@ window.CHOICE = [
  },
  {
   "id": "4/23-2",
+  "source": "真题",
   "board": "板块二　深度学习基础",
   "sub": "CNN",
   "type": "single",
@@ -1988,6 +2053,7 @@ window.CHOICE = [
  },
  {
   "id": "4/08-19",
+  "source": "真题",
   "board": "板块二　深度学习基础",
   "sub": "CNN",
   "type": "multi",
@@ -2019,6 +2085,7 @@ window.CHOICE = [
  },
  {
   "id": "2/04-15",
+  "source": "真题",
   "board": "板块二　深度学习基础",
   "sub": "CNN",
   "type": "single",
@@ -2049,6 +2116,7 @@ window.CHOICE = [
  },
  {
   "id": "4/22-11",
+  "source": "真题",
   "board": "板块二　深度学习基础",
   "sub": "反向传播 / 混合精度 / 框架 / 网络结构",
   "type": "single",
@@ -2079,6 +2147,7 @@ window.CHOICE = [
  },
  {
   "id": "4/22-19",
+  "source": "真题",
   "board": "板块二　深度学习基础",
   "sub": "反向传播 / 混合精度 / 框架 / 网络结构",
   "type": "multi",
@@ -2111,6 +2180,7 @@ window.CHOICE = [
  },
  {
   "id": "4/08-4",
+  "source": "真题",
   "board": "板块二　深度学习基础",
   "sub": "反向传播 / 混合精度 / 框架 / 网络结构",
   "type": "single",
@@ -2141,6 +2211,7 @@ window.CHOICE = [
  },
  {
   "id": "4/23-20",
+  "source": "真题",
   "board": "板块二　深度学习基础",
   "sub": "反向传播 / 混合精度 / 框架 / 网络结构",
   "type": "multi",
@@ -2173,6 +2244,7 @@ window.CHOICE = [
  },
  {
   "id": "4/15-15",
+  "source": "真题",
   "board": "板块二　深度学习基础",
   "sub": "反向传播 / 混合精度 / 框架 / 网络结构",
   "type": "single",
@@ -2203,6 +2275,7 @@ window.CHOICE = [
  },
  {
   "id": "4/15-18",
+  "source": "真题",
   "board": "板块二　深度学习基础",
   "sub": "反向传播 / 混合精度 / 框架 / 网络结构",
   "type": "multi",
@@ -2235,6 +2308,7 @@ window.CHOICE = [
  },
  {
   "id": "3/04-3",
+  "source": "真题",
   "board": "板块二　深度学习基础",
   "sub": "反向传播 / 混合精度 / 框架 / 网络结构",
   "type": "single",
@@ -2265,6 +2339,7 @@ window.CHOICE = [
  },
  {
   "id": "3/04-18",
+  "source": "真题",
   "board": "板块二　深度学习基础",
   "sub": "反向传播 / 混合精度 / 框架 / 网络结构",
   "type": "multi",
@@ -2298,6 +2373,7 @@ window.CHOICE = [
  },
  {
   "id": "4/15-2",
+  "source": "真题",
   "board": "板块三　机器学习经典",
   "sub": "聚类",
   "type": "single",
@@ -2328,6 +2404,7 @@ window.CHOICE = [
  },
  {
   "id": "4/15-5",
+  "source": "真题",
   "board": "板块三　机器学习经典",
   "sub": "聚类",
   "type": "single",
@@ -2358,6 +2435,7 @@ window.CHOICE = [
  },
  {
   "id": "4/22-9",
+  "source": "真题",
   "board": "板块三　机器学习经典",
   "sub": "聚类",
   "type": "single",
@@ -2388,6 +2466,7 @@ window.CHOICE = [
  },
  {
   "id": "3/14-7",
+  "source": "真题",
   "board": "板块三　机器学习经典",
   "sub": "聚类",
   "type": "single",
@@ -2418,6 +2497,7 @@ window.CHOICE = [
  },
  {
   "id": "2/04-20",
+  "source": "真题",
   "board": "板块三　机器学习经典",
   "sub": "聚类",
   "type": "multi",
@@ -2450,6 +2530,7 @@ window.CHOICE = [
  },
  {
   "id": "4/15-6",
+  "source": "真题",
   "board": "板块三　机器学习经典",
   "sub": "降维 / PCA",
   "type": "single",
@@ -2480,6 +2561,7 @@ window.CHOICE = [
  },
  {
   "id": "4/08-5",
+  "source": "真题",
   "board": "板块三　机器学习经典",
   "sub": "降维 / PCA",
   "type": "single",
@@ -2510,6 +2592,7 @@ window.CHOICE = [
  },
  {
   "id": "1/07-17",
+  "source": "真题",
   "board": "板块三　机器学习经典",
   "sub": "降维 / PCA",
   "type": "multi",
@@ -2541,6 +2624,7 @@ window.CHOICE = [
  },
  {
   "id": "4/22-10",
+  "source": "真题",
   "board": "板块三　机器学习经典",
   "sub": "评估指标",
   "type": "single",
@@ -2571,6 +2655,7 @@ window.CHOICE = [
  },
  {
   "id": "4/23-6",
+  "source": "真题",
   "board": "板块三　机器学习经典",
   "sub": "评估指标",
   "type": "single",
@@ -2601,6 +2686,7 @@ window.CHOICE = [
  },
  {
   "id": "3/04-4",
+  "source": "真题",
   "board": "板块三　机器学习经典",
   "sub": "评估指标",
   "type": "single",
@@ -2631,6 +2717,7 @@ window.CHOICE = [
  },
  {
   "id": "3/04-6",
+  "source": "真题",
   "board": "板块三　机器学习经典",
   "sub": "评估指标",
   "type": "single",
@@ -2661,6 +2748,7 @@ window.CHOICE = [
  },
  {
   "id": "2/04-7",
+  "source": "真题",
   "board": "板块三　机器学习经典",
   "sub": "评估指标",
   "type": "single",
@@ -2691,6 +2779,7 @@ window.CHOICE = [
  },
  {
   "id": "1/07-2",
+  "source": "真题",
   "board": "板块三　机器学习经典",
   "sub": "评估指标",
   "type": "single",
@@ -2721,6 +2810,7 @@ window.CHOICE = [
  },
  {
   "id": "4/15-9",
+  "source": "真题",
   "board": "板块三　机器学习经典",
   "sub": "损失函数 / 回归 / 过拟合",
   "type": "single",
@@ -2751,6 +2841,7 @@ window.CHOICE = [
  },
  {
   "id": "4/08-12",
+  "source": "真题",
   "board": "板块三　机器学习经典",
   "sub": "损失函数 / 回归 / 过拟合",
   "type": "single",
@@ -2781,6 +2872,7 @@ window.CHOICE = [
  },
  {
   "id": "1/07-7",
+  "source": "真题",
   "board": "板块三　机器学习经典",
   "sub": "损失函数 / 回归 / 过拟合",
   "type": "single",
@@ -2811,6 +2903,7 @@ window.CHOICE = [
  },
  {
   "id": "4/15-11",
+  "source": "真题",
   "board": "板块三　机器学习经典",
   "sub": "特征工程 / 特征选择",
   "type": "single",
@@ -2841,6 +2934,7 @@ window.CHOICE = [
  },
  {
   "id": "3/04-11",
+  "source": "真题",
   "board": "板块三　机器学习经典",
   "sub": "特征工程 / 特征选择",
   "type": "single",
@@ -2871,6 +2965,7 @@ window.CHOICE = [
  },
  {
   "id": "1/07-9",
+  "source": "真题",
   "board": "板块三　机器学习经典",
   "sub": "特征工程 / 特征选择",
   "type": "single",
@@ -2901,6 +2996,7 @@ window.CHOICE = [
  },
  {
   "id": "4/22-13",
+  "source": "真题",
   "board": "板块三　机器学习经典",
   "sub": "距离与相似度度量",
   "type": "single",
@@ -2931,6 +3027,7 @@ window.CHOICE = [
  },
  {
   "id": "4/22-17",
+  "source": "真题",
   "board": "板块三　机器学习经典",
   "sub": "距离与相似度度量",
   "type": "multi",
@@ -2963,6 +3060,7 @@ window.CHOICE = [
  },
  {
   "id": "2/04-4",
+  "source": "真题",
   "board": "板块三　机器学习经典",
   "sub": "距离与相似度度量",
   "type": "single",
@@ -2993,6 +3091,7 @@ window.CHOICE = [
  },
  {
   "id": "3/14-2",
+  "source": "真题",
   "board": "板块三　机器学习经典",
   "sub": "监督学习 / 集成 / SVM",
   "type": "single",
@@ -3019,6 +3118,7 @@ window.CHOICE = [
  },
  {
   "id": "3/04-7",
+  "source": "真题",
   "board": "板块三　机器学习经典",
   "sub": "监督学习 / 集成 / SVM",
   "type": "single",
@@ -3049,6 +3149,7 @@ window.CHOICE = [
  },
  {
   "id": "2/04-18",
+  "source": "真题",
   "board": "板块三　机器学习经典",
   "sub": "监督学习 / 集成 / SVM",
   "type": "multi",
@@ -3081,6 +3182,7 @@ window.CHOICE = [
  },
  {
   "id": "3/14-9",
+  "source": "真题",
   "board": "板块四　线性代数",
   "sub": "矩阵运算 / 初等变换",
   "type": "single",
@@ -3111,6 +3213,7 @@ window.CHOICE = [
  },
  {
   "id": "1/07-4",
+  "source": "真题",
   "board": "板块四　线性代数",
   "sub": "矩阵运算 / 初等变换",
   "type": "single",
@@ -3141,6 +3244,7 @@ window.CHOICE = [
  },
  {
   "id": "4/22-5",
+  "source": "真题",
   "board": "板块四　线性代数",
   "sub": "可逆 / 正交 / 逆与伴随 / 行列式",
   "type": "single",
@@ -3171,6 +3275,7 @@ window.CHOICE = [
  },
  {
   "id": "2/04-1",
+  "source": "真题",
   "board": "板块四　线性代数",
   "sub": "可逆 / 正交 / 逆与伴随 / 行列式",
   "type": "single",
@@ -3201,6 +3306,7 @@ window.CHOICE = [
  },
  {
   "id": "1/07-3",
+  "source": "真题",
   "board": "板块四　线性代数",
   "sub": "可逆 / 正交 / 逆与伴随 / 行列式",
   "type": "single",
@@ -3221,6 +3327,7 @@ window.CHOICE = [
  },
  {
   "id": "3/14-8",
+  "source": "真题",
   "board": "板块四　线性代数",
   "sub": "特征值 / 对角化 / 迹 / 特征向量",
   "type": "single",
@@ -3251,6 +3358,7 @@ window.CHOICE = [
  },
  {
   "id": "3/14-12",
+  "source": "真题",
   "board": "板块四　线性代数",
   "sub": "特征值 / 对角化 / 迹 / 特征向量",
   "type": "single",
@@ -3281,6 +3389,7 @@ window.CHOICE = [
  },
  {
   "id": "1/07-12",
+  "source": "真题",
   "board": "板块四　线性代数",
   "sub": "特征值 / 对角化 / 迹 / 特征向量",
   "type": "open",
@@ -3292,6 +3401,7 @@ window.CHOICE = [
  },
  {
   "id": "3/04-8",
+  "source": "真题",
   "board": "板块四　线性代数",
   "sub": "特征值 / 对角化 / 迹 / 特征向量",
   "type": "single",
@@ -3314,6 +3424,7 @@ window.CHOICE = [
  },
  {
   "id": "3/14-15",
+  "source": "真题",
   "board": "板块四　线性代数",
   "sub": "特征值 / 对角化 / 迹 / 特征向量",
   "type": "single",
@@ -3344,6 +3455,7 @@ window.CHOICE = [
  },
  {
   "id": "4/08-2",
+  "source": "真题",
   "board": "板块四　线性代数",
   "sub": "SVD / 秩 / 线性方程组",
   "type": "single",
@@ -3374,6 +3486,7 @@ window.CHOICE = [
  },
  {
   "id": "3/14-10",
+  "source": "真题",
   "board": "板块四　线性代数",
   "sub": "SVD / 秩 / 线性方程组",
   "type": "single",
@@ -3404,6 +3517,7 @@ window.CHOICE = [
  },
  {
   "id": "4/15-12",
+  "source": "真题",
   "board": "板块四　线性代数",
   "sub": "SVD / 秩 / 线性方程组",
   "type": "single",
@@ -3434,6 +3548,7 @@ window.CHOICE = [
  },
  {
   "id": "3/14-13",
+  "source": "真题",
   "board": "板块四　线性代数",
   "sub": "SVD / 秩 / 线性方程组",
   "type": "single",
@@ -3464,6 +3579,7 @@ window.CHOICE = [
  },
  {
   "id": "3/14-11",
+  "source": "真题",
   "board": "板块四　线性代数",
   "sub": "SVD / 秩 / 线性方程组",
   "type": "single",
@@ -3494,6 +3610,7 @@ window.CHOICE = [
  },
  {
   "id": "2/04-13",
+  "source": "真题",
   "board": "板块四　线性代数",
   "sub": "SVD / 秩 / 线性方程组",
   "type": "single",
@@ -3524,6 +3641,7 @@ window.CHOICE = [
  },
  {
   "id": "2/04-17",
+  "source": "真题",
   "board": "板块四　线性代数",
   "sub": "SVD / 秩 / 线性方程组",
   "type": "multi",
@@ -3556,6 +3674,7 @@ window.CHOICE = [
  },
  {
   "id": "4/15-3",
+  "source": "真题",
   "board": "板块四　线性代数",
   "sub": "向量空间 / 线性相关 / 子空间 / 范数 / 二次型",
   "type": "single",
@@ -3586,6 +3705,7 @@ window.CHOICE = [
  },
  {
   "id": "4/15-14",
+  "source": "真题",
   "board": "板块四　线性代数",
   "sub": "向量空间 / 线性相关 / 子空间 / 范数 / 二次型",
   "type": "single",
@@ -3616,6 +3736,7 @@ window.CHOICE = [
  },
  {
   "id": "4/23-14",
+  "source": "真题",
   "board": "板块四　线性代数",
   "sub": "向量空间 / 线性相关 / 子空间 / 范数 / 二次型",
   "type": "single",
@@ -3646,6 +3767,7 @@ window.CHOICE = [
  },
  {
   "id": "4/08-15",
+  "source": "真题",
   "board": "板块四　线性代数",
   "sub": "向量空间 / 线性相关 / 子空间 / 范数 / 二次型",
   "type": "single",
@@ -3676,6 +3798,7 @@ window.CHOICE = [
  },
  {
   "id": "1/07-6",
+  "source": "真题",
   "board": "板块四　线性代数",
   "sub": "向量空间 / 线性相关 / 子空间 / 范数 / 二次型",
   "type": "open",
@@ -3687,6 +3810,7 @@ window.CHOICE = [
  },
  {
   "id": "1/07-1",
+  "source": "真题",
   "board": "板块四　线性代数",
   "sub": "向量空间 / 线性相关 / 子空间 / 范数 / 二次型",
   "type": "open",
@@ -3698,6 +3822,7 @@ window.CHOICE = [
  },
  {
   "id": "1/07-16",
+  "source": "真题",
   "board": "板块四　线性代数",
   "sub": "向量空间 / 线性相关 / 子空间 / 范数 / 二次型",
   "type": "multi",
@@ -3730,6 +3855,7 @@ window.CHOICE = [
  },
  {
   "id": "4/22-15",
+  "source": "真题",
   "board": "板块四　线性代数",
   "sub": "向量与相似度计算",
   "type": "single",
@@ -3760,6 +3886,7 @@ window.CHOICE = [
  },
  {
   "id": "4/23-15",
+  "source": "真题",
   "board": "板块四　线性代数",
   "sub": "向量与相似度计算",
   "type": "open",
@@ -3771,6 +3898,7 @@ window.CHOICE = [
  },
  {
   "id": "4/08-3",
+  "source": "真题",
   "board": "板块五　概率统计",
   "sub": "贝叶斯 / 全概率",
   "type": "single",
@@ -3801,6 +3929,7 @@ window.CHOICE = [
  },
  {
   "id": "4/08-9",
+  "source": "真题",
   "board": "板块五　概率统计",
   "sub": "贝叶斯 / 全概率",
   "type": "single",
@@ -3831,6 +3960,7 @@ window.CHOICE = [
  },
  {
   "id": "3/14-4",
+  "source": "真题",
   "board": "板块五　概率统计",
   "sub": "贝叶斯 / 全概率",
   "type": "single",
@@ -3861,6 +3991,7 @@ window.CHOICE = [
  },
  {
   "id": "1/07-19",
+  "source": "真题",
   "board": "板块五　概率统计",
   "sub": "贝叶斯 / 全概率",
   "type": "multi",
@@ -3893,6 +4024,7 @@ window.CHOICE = [
  },
  {
   "id": "4/22-18",
+  "source": "真题",
   "board": "板块五　概率统计",
   "sub": "最大似然估计（MLE）",
   "type": "multi",
@@ -3925,6 +4057,7 @@ window.CHOICE = [
  },
  {
   "id": "4/15-8",
+  "source": "真题",
   "board": "板块五　概率统计",
   "sub": "最大似然估计（MLE）",
   "type": "single",
@@ -3955,6 +4088,7 @@ window.CHOICE = [
  },
  {
   "id": "3/14-5",
+  "source": "真题",
   "board": "板块五　概率统计",
   "sub": "最大似然估计（MLE）",
   "type": "single",
@@ -3985,6 +4119,7 @@ window.CHOICE = [
  },
  {
   "id": "4/15-19",
+  "source": "真题",
   "board": "板块五　概率统计",
   "sub": "期望方差 / 不等式",
   "type": "multi",
@@ -4017,6 +4152,7 @@ window.CHOICE = [
  },
  {
   "id": "3/04-5",
+  "source": "真题",
   "board": "板块五　概率统计",
   "sub": "期望方差 / 不等式",
   "type": "single",
@@ -4047,6 +4183,7 @@ window.CHOICE = [
  },
  {
   "id": "2/04-10",
+  "source": "真题",
   "board": "板块五　概率统计",
   "sub": "期望方差 / 不等式",
   "type": "single",
@@ -4073,6 +4210,7 @@ window.CHOICE = [
  },
  {
   "id": "4/23-19",
+  "source": "真题",
   "board": "板块五　概率统计",
   "sub": "分布与随机过程",
   "type": "multi",
@@ -4106,6 +4244,7 @@ window.CHOICE = [
  },
  {
   "id": "2/04-16",
+  "source": "真题",
   "board": "板块五　概率统计",
   "sub": "分布与随机过程",
   "type": "multi",
@@ -4143,6 +4282,7 @@ window.CHOICE = [
  },
  {
   "id": "3/14-17",
+  "source": "真题",
   "board": "板块五　概率统计",
   "sub": "分布与随机过程",
   "type": "multi",
@@ -4175,6 +4315,7 @@ window.CHOICE = [
  },
  {
   "id": "4/08-1",
+  "source": "真题",
   "board": "板块五　概率统计",
   "sub": "相关系数 / 大数律 / 集合",
   "type": "single",
@@ -4205,6 +4346,7 @@ window.CHOICE = [
  },
  {
   "id": "3/04-10",
+  "source": "真题",
   "board": "板块五　概率统计",
   "sub": "相关系数 / 大数律 / 集合",
   "type": "single",
@@ -4235,6 +4377,7 @@ window.CHOICE = [
  },
  {
   "id": "3/04-20",
+  "source": "真题",
   "board": "板块五　概率统计",
   "sub": "相关系数 / 大数律 / 集合",
   "type": "single",
@@ -4265,6 +4408,7 @@ window.CHOICE = [
  },
  {
   "id": "4/22-3",
+  "source": "真题",
   "board": "板块六　数值计算",
   "sub": "迭代法",
   "type": "single",
@@ -4295,6 +4439,7 @@ window.CHOICE = [
  },
  {
   "id": "2/04-12",
+  "source": "真题",
   "board": "板块六　数值计算",
   "sub": "迭代法",
   "type": "single",
@@ -4325,6 +4470,7 @@ window.CHOICE = [
  },
  {
   "id": "1/07-15",
+  "source": "真题",
   "board": "板块六　数值计算",
   "sub": "迭代法",
   "type": "single",
@@ -4351,6 +4497,7 @@ window.CHOICE = [
  },
  {
   "id": "4/15-16",
+  "source": "真题",
   "board": "板块六　数值计算",
   "sub": "迭代法",
   "type": "multi",
@@ -4381,6 +4528,7 @@ window.CHOICE = [
  },
  {
   "id": "3/04-19",
+  "source": "真题",
   "board": "板块六　数值计算",
   "sub": "迭代法",
   "type": "multi",
@@ -4412,6 +4560,7 @@ window.CHOICE = [
  },
  {
   "id": "4/15-20",
+  "source": "真题",
   "board": "板块六　数值计算",
   "sub": "插值",
   "type": "multi",
@@ -4444,6 +4593,7 @@ window.CHOICE = [
  },
  {
   "id": "4/23-13",
+  "source": "真题",
   "board": "板块六　数值计算",
   "sub": "插值",
   "type": "single",
@@ -4474,6 +4624,7 @@ window.CHOICE = [
  },
  {
   "id": "3/04-2",
+  "source": "真题",
   "board": "板块六　数值计算",
   "sub": "插值",
   "type": "single",
@@ -4504,6 +4655,7 @@ window.CHOICE = [
  },
  {
   "id": "4/22-12",
+  "source": "真题",
   "board": "板块六　数值计算",
   "sub": "数值积分",
   "type": "single",
@@ -4534,6 +4686,7 @@ window.CHOICE = [
  },
  {
   "id": "1/07-13",
+  "source": "真题",
   "board": "板块六　数值计算",
   "sub": "数值积分",
   "type": "single",
@@ -4564,6 +4717,7 @@ window.CHOICE = [
  },
  {
   "id": "3/04-12",
+  "source": "真题",
   "board": "板块六　数值计算",
   "sub": "数值微分与误差",
   "type": "single",
@@ -4594,6 +4748,7 @@ window.CHOICE = [
  },
  {
   "id": "4/08-11",
+  "source": "真题",
   "board": "板块六　数值计算",
   "sub": "数值微分与误差",
   "type": "single",
@@ -4624,6 +4779,7 @@ window.CHOICE = [
  },
  {
   "id": "4/08-17",
+  "source": "真题",
   "board": "板块六　数值计算",
   "sub": "数值微分与误差",
   "type": "multi",
@@ -4656,6 +4812,7 @@ window.CHOICE = [
  },
  {
   "id": "3/14-18",
+  "source": "真题",
   "board": "板块六　数值计算",
   "sub": "数值微分与误差",
   "type": "multi",
@@ -4688,6 +4845,7 @@ window.CHOICE = [
  },
  {
   "id": "4/22-2",
+  "source": "真题",
   "board": "板块七　其他",
   "sub": "",
   "type": "single",
@@ -4714,6 +4872,7 @@ window.CHOICE = [
  },
  {
   "id": "4/23-5",
+  "source": "真题",
   "board": "板块七　其他",
   "sub": "",
   "type": "single",
@@ -4744,6 +4903,7 @@ window.CHOICE = [
  },
  {
   "id": "3/14-6",
+  "source": "真题",
   "board": "板块七　其他",
   "sub": "",
   "type": "single",
@@ -4771,11 +4931,3148 @@ window.CHOICE = [
   ],
   "answer": "C（0.2）",
   "explain": "Q←Q+α[r+γ·maxQ(s₂)−Q]=0+0.1·(r+0)=0.1r，由 r=2 得 0.2。⚠️（即时奖励 r 的具体值被页面截断，按 r=2 推算）"
+ },
+ {
+  "id": "LA-L1-01",
+  "source": "方向",
+  "board": "🎯 LLM Agent",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "LLM Agent 与\"单纯调用一次 LLM\"的核心区别是？",
+  "options": [
+   [
+    "A",
+    "Agent 参数量更大"
+   ],
+   [
+    "B",
+    "Agent 能感知环境、规划并调用工具，自主完成多步任务；LLM 只做单次文本生成"
+   ],
+   [
+    "C",
+    "Agent 不需要 LLM"
+   ],
+   [
+    "D",
+    "Agent 只能处理图像"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "Agent = LLM 大脑 + 规划/记忆/工具 + 多步循环，强调与环境交互、自主完成任务。"
+ },
+ {
+  "id": "LA-L1-02",
+  "source": "方向",
+  "board": "🎯 LLM Agent",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "ReAct 框架的核心机制是？",
+  "options": [
+   [
+    "A",
+    "只推理不行动"
+   ],
+   [
+    "B",
+    "只行动不推理"
+   ],
+   [
+    "C",
+    "推理(Reasoning)与行动(Acting)交替，用每步观察结果指导下一步"
+   ],
+   [
+    "D",
+    "一次性输出全部动作"
+   ]
+  ],
+  "correct": [
+   "C"
+  ],
+  "answer": "C",
+  "explain": "ReAct = Reason→Act→Observe 循环，边想边做。"
+ },
+ {
+  "id": "LA-L1-03",
+  "source": "方向",
+  "board": "🎯 LLM Agent",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "Agent 的\"工具调用(Tool Use)\"通常如何实现？",
+  "options": [
+   [
+    "A",
+    "模型直接修改权重去执行"
+   ],
+   [
+    "B",
+    "模型按约定格式(如 JSON)输出工具名与参数，由外部代码执行后把结果返回模型"
+   ],
+   [
+    "C",
+    "人工执行"
+   ],
+   [
+    "D",
+    "随机选择工具"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "模型只产出\"调用意图\"，真正执行在模型外部（Function Calling）。"
+ },
+ {
+  "id": "LA-L1-04",
+  "source": "方向",
+  "board": "🎯 LLM Agent",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "下列哪项是 Agent \"长期记忆\"的典型实现？",
+  "options": [
+   [
+    "A",
+    "模型的上下文窗口"
+   ],
+   [
+    "B",
+    "向量数据库存历史、按需检索"
+   ],
+   [
+    "C",
+    "模型权重"
+   ],
+   [
+    "D",
+    "GPU 显存"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "短期记忆≈上下文窗口，长期记忆≈外部向量库 + 检索。"
+ },
+ {
+  "id": "LA-L1-05",
+  "source": "方向",
+  "board": "🎯 LLM Agent",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "Agent 中 \"Reflection(反思)\" 的作用是？",
+  "options": [
+   [
+    "A",
+    "增大模型"
+   ],
+   [
+    "B",
+    "让 Agent 审视自己的中间结果/输出并修正，提升任务成功率"
+   ],
+   [
+    "C",
+    "减少 token"
+   ],
+   [
+    "D",
+    "加密通信"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "自我反思/自我批评是提升多步任务可靠性的常用机制（如 Reflexion）。"
+ },
+ {
+  "id": "LA-L1-06",
+  "source": "方向",
+  "board": "🎯 LLM Agent",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "把复杂任务先拆成子任务再逐步执行，最接近哪种思想？",
+  "options": [
+   [
+    "A",
+    "任务分解 / 分而治之（如 Plan-and-Execute、CoT）"
+   ],
+   [
+    "B",
+    "量化"
+   ],
+   [
+    "C",
+    "蒸馏"
+   ],
+   [
+    "D",
+    "剪枝"
+   ]
+  ],
+  "correct": [
+   "A"
+  ],
+  "answer": "A",
+  "explain": "规划(Planning)的核心是任务分解。"
+ },
+ {
+  "id": "LA-L1-07",
+  "source": "方向",
+  "board": "🎯 LLM Agent",
+  "sub": "L1 基础",
+  "type": "multi",
+  "stem": "**[LA-L1-07]** 一个典型 LLM Agent 系统通常包含哪些模块？",
+  "options": [
+   [
+    "A",
+    "规划(Planning)"
+   ],
+   [
+    "B",
+    "记忆(Memory)"
+   ],
+   [
+    "C",
+    "工具调用(Tool Use)"
+   ],
+   [
+    "D",
+    "行动/执行(Action)"
+   ]
+  ],
+  "correct": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "answer": "ABCD",
+  "explain": "经典四件套，外加 LLM 作为决策核心。"
+ },
+ {
+  "id": "LA-L1-08",
+  "source": "方向",
+  "board": "🎯 LLM Agent",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "关于 Function Calling，正确的是？",
+  "options": [
+   [
+    "A",
+    "模型亲自执行函数"
+   ],
+   [
+    "B",
+    "模型输出结构化的函数调用(名称+参数)，实际执行在模型之外，结果再回灌"
+   ],
+   [
+    "C",
+    "必须用 Python"
+   ],
+   [
+    "D",
+    "不需要函数定义"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "同 LA-L1-03，强调\"意图与执行分离\"。"
+ },
+ {
+  "id": "LA-L1-09",
+  "source": "方向",
+  "board": "🎯 LLM Agent",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "Agent 在多步任务中\"幻觉工具/乱传参数\"，最直接的缓解手段是？",
+  "options": [
+   [
+    "A",
+    "增大温度"
+   ],
+   [
+    "B",
+    "在 prompt 明确给出可用工具列表与参数 schema，并对非法调用做校验/重试"
+   ],
+   [
+    "C",
+    "关闭所有工具"
+   ],
+   [
+    "D",
+    "换种语言"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "约束可用工具 + schema 校验 + 失败重试。"
+ },
+ {
+  "id": "LA-L1-10",
+  "source": "方向",
+  "board": "🎯 LLM Agent",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "ReAct 与单纯 Chain-of-Thought(CoT) 的关键差别？",
+  "options": [
+   [
+    "A",
+    "无差别"
+   ],
+   [
+    "B",
+    "ReAct 在推理中穿插真实工具调用与环境观察(可与外界交互)，CoT 只是模型内部推理"
+   ],
+   [
+    "C",
+    "CoT 更适合 Agent"
+   ],
+   [
+    "D",
+    "ReAct 不能推理"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "CoT 是\"想\"，ReAct 是\"边想边与环境交互\"。"
+ },
+ {
+  "id": "LA-L1-11",
+  "source": "方向",
+  "board": "🎯 LLM Agent",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "思维链(Chain-of-Thought)提示主要带来什么？",
+  "options": [
+   [
+    "A",
+    "减少模型参数量"
+   ],
+   [
+    "B",
+    "让模型显式写出中间推理步骤，提升复杂推理准确率"
+   ],
+   [
+    "C",
+    "压缩上下文长度"
+   ],
+   [
+    "D",
+    "加密输出"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "把\"一步答案\"拆成\"逐步推理\"，显著改善多步/数学推理。"
+ },
+ {
+  "id": "LA-L1-12",
+  "source": "方向",
+  "board": "🎯 LLM Agent",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "few-shot(少样本)提示指？",
+  "options": [
+   [
+    "A",
+    "用少量数据重新训练权重"
+   ],
+   [
+    "B",
+    "在 prompt 里给几个示例引导模型，不改动权重"
+   ],
+   [
+    "C",
+    "只推理几步就停"
+   ],
+   [
+    "D",
+    "减少注意力头数"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "上下文里给范例(in-context learning)，无需更新参数。"
+ },
+ {
+  "id": "LA-L1-13",
+  "source": "方向",
+  "board": "🎯 LLM Agent",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "\"上下文窗口(context window)\"指？",
+  "options": [
+   [
+    "A",
+    "屏幕显示区域"
+   ],
+   [
+    "B",
+    "模型单次能处理的最大 token 数(输入+输出之和)"
+   ],
+   [
+    "C",
+    "GPU 显存大小"
+   ],
+   [
+    "D",
+    "训练轮数"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "窗口越大能容纳越长的对话/文档，但算力与显存开销也越大。"
+ },
+ {
+  "id": "LA-L1-14",
+  "source": "方向",
+  "board": "🎯 LLM Agent",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "Agent 的\"短期记忆\"通常对应？",
+  "options": [
+   [
+    "A",
+    "外部向量数据库"
+   ],
+   [
+    "B",
+    "当前对话/任务放在上下文窗口里的内容"
+   ],
+   [
+    "C",
+    "模型权重"
+   ],
+   [
+    "D",
+    "本地硬盘文件"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "短期=上下文窗口，长期=外部记忆库+检索(对比 LA-L1-04)。"
+ },
+ {
+  "id": "LA-L1-15",
+  "source": "方向",
+  "board": "🎯 LLM Agent",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "Plan-and-Execute 型 Agent 相比 ReAct 的特点是？",
+  "options": [
+   [
+    "A",
+    "没有计划、边走边看"
+   ],
+   [
+    "B",
+    "先生成完整计划，再逐步执行(规划与执行分离)"
+   ],
+   [
+    "C",
+    "不能调用工具"
+   ],
+   [
+    "D",
+    "只能走一步"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "先规划后执行；ReAct 则是推理与行动交错进行。"
+ },
+ {
+  "id": "LA-L1-16",
+  "source": "方向",
+  "board": "🎯 LLM Agent",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "想让 Agent 回答最新或专有知识(不在训练数据里)，最常用的轻量做法？",
+  "options": [
+   [
+    "A",
+    "从头重新预训练"
+   ],
+   [
+    "B",
+    "RAG：检索相关资料后拼进上下文再生成"
+   ],
+   [
+    "C",
+    "把模型量化"
+   ],
+   [
+    "D",
+    "蒸馏成小模型"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "检索增强，把外部知识注入上下文，免训练、可更新。"
+ },
+ {
+  "id": "LA-L1-17",
+  "source": "方向",
+  "board": "🎯 LLM Agent",
+  "sub": "L1 基础",
+  "type": "multi",
+  "stem": "**[LA-L1-17]** 让 Agent 的多步任务更可靠，常见做法有？",
+  "options": [
+   [
+    "A",
+    "显式规划/任务分解"
+   ],
+   [
+    "B",
+    "对工具调用结果做校验与失败重试"
+   ],
+   [
+    "C",
+    "自我反思(reflection)纠错"
+   ],
+   [
+    "D",
+    "限定可用工具集与输出格式(schema)"
+   ]
+  ],
+  "correct": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "answer": "ABCD",
+  "explain": "规划+校验重试+反思+约束输出，是提升 Agent 鲁棒性的常规组合拳。"
+ },
+ {
+  "id": "LA-L1-18",
+  "source": "方向",
+  "board": "🎯 LLM Agent",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "MCP(Model Context Protocol)大致是为了？",
+  "options": [
+   [
+    "A",
+    "压缩模型"
+   ],
+   [
+    "B",
+    "给 LLM/Agent 提供标准化的\"接外部工具与数据源\"的协议"
+   ],
+   [
+    "C",
+    "多卡训练通信"
+   ],
+   [
+    "D",
+    "图像生成"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "统一工具/数据接入的开放协议，让 Agent 即插即用各种外部能力。"
+ },
+ {
+  "id": "GA-L1-01",
+  "source": "方向",
+  "board": "🎯 游戏 Agent",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "传统游戏 NPC 行为通常怎么实现？相比 LLM Agent 的主要局限是？",
+  "options": [
+   [
+    "A",
+    "行为树/有限状态机；行为预设、不够灵活自然"
+   ],
+   [
+    "B",
+    "大模型；太慢"
+   ],
+   [
+    "C",
+    "随机；太精准"
+   ],
+   [
+    "D",
+    "没有方法"
+   ]
+  ],
+  "correct": [
+   "A"
+  ],
+  "answer": "A",
+  "explain": "行为树/FSM 可控但僵硬，LLM Agent 带来自然语言交互与泛化。"
+ },
+ {
+  "id": "GA-L1-02",
+  "source": "方向",
+  "board": "🎯 游戏 Agent",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "游戏 NPC 用 LLM Agent 后，\"角色一致性(Persona)\"指？",
+  "options": [
+   [
+    "A",
+    "帧率稳定"
+   ],
+   [
+    "B",
+    "NPC 始终符合其人设/性格/背景，不出戏"
+   ],
+   [
+    "C",
+    "模型权重不变"
+   ],
+   [
+    "D",
+    "玩家行为一致"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "角色扮演的核心要求：人设一致、不 OOC。"
+ },
+ {
+  "id": "GA-L1-03",
+  "source": "方向",
+  "board": "🎯 游戏 Agent",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "想让 NPC \"记住玩家之前的行为与对话\"，主要依赖？",
+  "options": [
+   [
+    "A",
+    "提高分辨率"
+   ],
+   [
+    "B",
+    "Agent 的长期记忆（记忆库 + 检索）"
+   ],
+   [
+    "C",
+    "更大显卡"
+   ],
+   [
+    "D",
+    "重启游戏"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "长期记忆 + 检索让 NPC 具备\"记得你\"的体验。"
+ },
+ {
+  "id": "GA-L1-04",
+  "source": "方向",
+  "board": "🎯 游戏 Agent",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "游戏场景对 Agent 哪个约束通常比通用场景更强？",
+  "options": [
+   [
+    "A",
+    "实时性/低延迟（玩家不能等太久）"
+   ],
+   [
+    "B",
+    "没有约束"
+   ],
+   [
+    "C",
+    "不需要安全"
+   ],
+   [
+    "D",
+    "不需一致性"
+   ]
+  ],
+  "correct": [
+   "A"
+  ],
+  "answer": "A",
+  "explain": "实时交互对延迟、稳定性要求很高。"
+ },
+ {
+  "id": "GA-L1-05",
+  "source": "方向",
+  "board": "🎯 游戏 Agent",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "\"State Tracking(状态跟踪)\" 在游戏 Agent 中指？",
+  "options": [
+   [
+    "A",
+    "跟踪显存"
+   ],
+   [
+    "B",
+    "维护剧情进展、任务状态、角色关系等动态状态，供决策使用"
+   ],
+   [
+    "C",
+    "跟踪帧率"
+   ],
+   [
+    "D",
+    "跟踪网络"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "游戏 Agent 要持续追踪世界/剧情/玩家状态。"
+ },
+ {
+  "id": "GA-L1-06",
+  "source": "方向",
+  "board": "🎯 游戏 Agent",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "把 LLM 接入游戏研发管线（自动生成策划配置/代码/测试/资产），本质是把 Agent 当作？",
+  "options": [
+   [
+    "A",
+    "渲染器"
+   ],
+   [
+    "B",
+    "研发流程中的智能协作者/工具，提升生产效率"
+   ],
+   [
+    "C",
+    "物理引擎"
+   ],
+   [
+    "D",
+    "数据库"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "AI 驱动的工业化研发协作（对应你举的\"部署进研发管线\"场景）。"
+ },
+ {
+  "id": "GA-L1-07",
+  "source": "方向",
+  "board": "🎯 游戏 Agent",
+  "sub": "L1 基础",
+  "type": "multi",
+  "stem": "**[GA-L1-07]** 评测一个角色扮演 NPC Agent，下列哪些是合理维度？",
+  "options": [
+   [
+    "A",
+    "角色一致性"
+   ],
+   [
+    "B",
+    "叙事合理性"
+   ],
+   [
+    "C",
+    "工具调用/任务完成效果"
+   ],
+   [
+    "D",
+    "安全性（不输出不当内容）"
+   ]
+  ],
+  "correct": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "answer": "ABCD",
+  "explain": "游戏 Agent 评测需多维：一致性、叙事、功能、安全。"
+ },
+ {
+  "id": "GA-L1-08",
+  "source": "方向",
+  "board": "🎯 游戏 Agent",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "多个 NPC 协作推进一段剧情，属于哪个方向的问题？",
+  "options": [
+   [
+    "A",
+    "单模型量化"
+   ],
+   [
+    "B",
+    "多智能体(Multi-Agent)协作"
+   ],
+   [
+    "C",
+    "图像生成"
+   ],
+   [
+    "D",
+    "数据清洗"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "多 NPC = 多智能体协作/通信。"
+ },
+ {
+  "id": "GA-L1-09",
+  "source": "方向",
+  "board": "🎯 游戏 Agent",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "给 NPC 注入世界观/剧情设定，最轻量的做法？",
+  "options": [
+   [
+    "A",
+    "重新训练模型"
+   ],
+   [
+    "B",
+    "把设定写进 prompt，或用 RAG 按需检索注入"
+   ],
+   [
+    "C",
+    "量化模型"
+   ],
+   [
+    "D",
+    "更换游戏引擎"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "设定走 prompt/检索注入，免训练、易更新。"
+ },
+ {
+  "id": "GA-L1-10",
+  "source": "方向",
+  "board": "🎯 游戏 Agent",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "\"可控性\"对游戏 NPC 为何关键？",
+  "options": [
+   [
+    "A",
+    "为了省显存"
+   ],
+   [
+    "B",
+    "防止 NPC 说出不符合人设、不当或泄露剧透的内容"
+   ],
+   [
+    "C",
+    "提高帧率"
+   ],
+   [
+    "D",
+    "与游戏无关"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "可控=不出戏、不越界、不剧透，是上线的硬门槛。"
+ },
+ {
+  "id": "GA-L1-11",
+  "source": "方向",
+  "board": "🎯 游戏 Agent",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "NPC 对话产生\"幻觉\"(编造不存在的剧情/道具)的主要危害是？",
+  "options": [
+   [
+    "A",
+    "帧率下降"
+   ],
+   [
+    "B",
+    "破坏世界观一致性、误导玩家"
+   ],
+   [
+    "C",
+    "让模型变大"
+   ],
+   [
+    "D",
+    "没有危害"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "游戏对设定一致性要求高，幻觉直接砸沉浸感。"
+ },
+ {
+  "id": "GA-L1-12",
+  "source": "方向",
+  "board": "🎯 游戏 Agent",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "用 LLM 批量生成策划配置、对白文本，属于 AI 在游戏研发中的哪类应用？",
+  "options": [
+   [
+    "A",
+    "画面渲染优化"
+   ],
+   [
+    "B",
+    "内容生产(研发管线提效)"
+   ],
+   [
+    "C",
+    "物理模拟"
+   ],
+   [
+    "D",
+    "网络同步"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "AI 进研发管线，提升内容生产效率(对应岗位 P7/TRAE 方向)。"
+ },
+ {
+  "id": "GA-L1-13",
+  "source": "方向",
+  "board": "🎯 游戏 Agent",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "要评测 NPC 对话的\"角色一致性\"，可行做法是？",
+  "options": [
+   [
+    "A",
+    "只测帧率"
+   ],
+   [
+    "B",
+    "用规则/模型检查回复是否贴合人设，或人工/LLM 打分"
+   ],
+   [
+    "C",
+    "测显存占用"
+   ],
+   [
+    "D",
+    "统计网络延迟"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "一致性靠规则/模型审查 + 人工或 LLM 评分。"
+ },
+ {
+  "id": "GA-L1-14",
+  "source": "方向",
+  "board": "🎯 游戏 Agent",
+  "sub": "L1 基础",
+  "type": "multi",
+  "stem": "**[GA-L1-14]** 游戏 Agent 落地时常见的工程约束有？",
+  "options": [
+   [
+    "A",
+    "实时延迟"
+   ],
+   [
+    "B",
+    "调用成本(token 费用)"
+   ],
+   [
+    "C",
+    "安全与合规"
+   ],
+   [
+    "D",
+    "角色/剧情一致性"
+   ]
+  ],
+  "correct": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "answer": "ABCD",
+  "explain": "延迟、成本、安全、一致性，缺一不可。"
+ },
+ {
+  "id": "GA-L1-15",
+  "source": "方向",
+  "board": "🎯 游戏 Agent",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "行为树(Behavior Tree)与 LLM Agent 结合，常见模式是？",
+  "options": [
+   [
+    "A",
+    "二者互斥不能共存"
+   ],
+   [
+    "B",
+    "行为树管控流程与约束，LLM 负责灵活的语言生成与决策"
+   ],
+   [
+    "C",
+    "用 LLM 替代渲染"
+   ],
+   [
+    "D",
+    "二者都做物理引擎"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "行为树保证可控/可预期，LLM 提供灵活与自然，互补。"
+ },
+ {
+  "id": "RL-L1-01",
+  "source": "方向",
+  "board": "🎯 强化学习 (RL) 基础",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "MDP(马尔可夫决策过程)的\"马尔可夫性\"指？",
+  "options": [
+   [
+    "A",
+    "奖励恒为正"
+   ],
+   [
+    "B",
+    "下一状态与奖励只依赖当前状态和动作，与更早的历史无关"
+   ],
+   [
+    "C",
+    "状态空间必须有限"
+   ],
+   [
+    "D",
+    "策略必须是确定性的"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "马尔可夫性 = 无后效性：未来只取决于\"现在\"，不取决于\"怎么走到现在\"。"
+ },
+ {
+  "id": "RL-L1-02",
+  "source": "方向",
+  "board": "🎯 强化学习 (RL) 基础",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "折扣因子 γ 的作用是？",
+  "options": [
+   [
+    "A",
+    "控制神经网络学习率"
+   ],
+   [
+    "B",
+    "权衡即时奖励与未来奖励（γ 越大越重视长期回报）"
+   ],
+   [
+    "C",
+    "决定 ε-greedy 的探索概率"
+   ],
+   [
+    "D",
+    "对状态做归一化"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "γ∈[0,1]，越接近 1 越\"有远见\"，也保证无限期回报收敛。"
+ },
+ {
+  "id": "RL-L1-03",
+  "source": "方向",
+  "board": "🎯 强化学习 (RL) 基础",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "状态价值函数 V^π(s) 的含义是？",
+  "options": [
+   [
+    "A",
+    "在状态 s 立即获得的单步奖励"
+   ],
+   [
+    "B",
+    "从状态 s 出发、遵循策略 π 的期望累积回报"
+   ],
+   [
+    "C",
+    "状态 s 被访问的次数"
+   ],
+   [
+    "D",
+    "从 s 转移出去的概率"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "V 衡量\"在这个状态、按这个策略走下去，长期能拿多少\"。"
+ },
+ {
+  "id": "RL-L1-04",
+  "source": "方向",
+  "board": "🎯 强化学习 (RL) 基础",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "最优情况下，状态价值 V\\*(s) 与动作价值 Q\\*(s,a) 的关系是？",
+  "options": [
+   [
+    "A",
+    "V\\*(s) = max_a Q\\*(s,a)"
+   ],
+   [
+    "B",
+    "Q\\*(s,a) = max_s V\\*(s)"
+   ],
+   [
+    "C",
+    "两者相互独立"
+   ],
+   [
+    "D",
+    "V\\*(s) = Σ_a Q\\*(s,a)"
+   ]
+  ],
+  "correct": [
+   "A"
+  ],
+  "answer": "A",
+  "explain": "最优状态价值 = 在该状态选最优动作的动作价值。"
+ },
+ {
+  "id": "RL-L1-05",
+  "source": "方向",
+  "board": "🎯 强化学习 (RL) 基础",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "贝尔曼方程的核心思想是？",
+  "options": [
+   [
+    "A",
+    "价值 = 即时奖励 + 折扣后的后继状态价值（递归分解）"
+   ],
+   [
+    "B",
+    "把奖励做傅里叶变换"
+   ],
+   [
+    "C",
+    "对策略参数求梯度"
+   ],
+   [
+    "D",
+    "对状态聚类降维"
+   ]
+  ],
+  "correct": [
+   "A"
+  ],
+  "answer": "A",
+  "explain": "贝尔曼方程把长期价值拆成\"当下一步 + 未来价值\"的递归形式（自举）。"
+ },
+ {
+  "id": "RL-L1-06",
+  "source": "方向",
+  "board": "🎯 强化学习 (RL) 基础",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "回报(return) G_t 通常指？",
+  "options": [
+   [
+    "A",
+    "单步奖励 r_t"
+   ],
+   [
+    "B",
+    "从 t 时刻起的(折扣)累积奖励 Σ_k γ^k r_{t+k}"
+   ],
+   [
+    "C",
+    "所有奖励的平均"
+   ],
+   [
+    "D",
+    "整条轨迹的最大单步奖励"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "回报是\"从此刻往后\"的累积(折扣)奖励，是价值函数的估计目标。"
+ },
+ {
+  "id": "RL-L1-07",
+  "source": "方向",
+  "board": "🎯 强化学习 (RL) 基础",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "ε-greedy 策略用来平衡？",
+  "options": [
+   [
+    "A",
+    "偏差与方差"
+   ],
+   [
+    "B",
+    "探索(以 ε 概率随机选)与利用(以 1−ε 选当前估计最优)"
+   ],
+   [
+    "C",
+    "训练与推理速度"
+   ],
+   [
+    "D",
+    "on-policy 与 off-policy"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "最朴素的探索-利用权衡手段。"
+ },
+ {
+  "id": "RL-L1-08",
+  "source": "方向",
+  "board": "🎯 强化学习 (RL) 基础",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "蒙特卡洛(MC)方法估计价值的特点是？",
+  "options": [
+   [
+    "A",
+    "需要已知环境转移模型"
+   ],
+   [
+    "B",
+    "用完整 episode 的真实回报更新，必须等回合结束"
+   ],
+   [
+    "C",
+    "每一步都自举更新"
+   ],
+   [
+    "D",
+    "完全不需要采样"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "MC 用\"实际走完一整局\"的真实回报，无偏但方差大、需回合制。"
+ },
+ {
+  "id": "RL-L1-09",
+  "source": "方向",
+  "board": "🎯 强化学习 (RL) 基础",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "时序差分(TD)学习相比 MC 的关键区别是？",
+  "options": [
+   [
+    "A",
+    "TD 用自举(bootstrap)、单步即可更新，无需等回合结束"
+   ],
+   [
+    "B",
+    "TD 必须等完整回合"
+   ],
+   [
+    "C",
+    "TD 不能用于无模型环境"
+   ],
+   [
+    "D",
+    "两者完全等价"
+   ]
+  ],
+  "correct": [
+   "A"
+  ],
+  "answer": "A",
+  "explain": "TD = 用\"即时奖励 + 对后继状态的估计\"来更新，可在线、单步学习。"
+ },
+ {
+  "id": "RL-L1-10",
+  "source": "方向",
+  "board": "🎯 强化学习 (RL) 基础",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "Q-learning 属于哪一类方法？",
+  "options": [
+   [
+    "A",
+    "on-policy"
+   ],
+   [
+    "B",
+    "off-policy（用 max 学习最优策略，行为策略可另用 ε-greedy 采样）"
+   ],
+   [
+    "C",
+    "基于模型(model-based)"
+   ],
+   [
+    "D",
+    "策略梯度"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "Q-learning 更新用 max_a' Q，学习的是最优策略，与采样策略可不同 → off-policy。"
+ },
+ {
+  "id": "RL-L1-11",
+  "source": "方向",
+  "board": "🎯 强化学习 (RL) 基础",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "SARSA 与 Q-learning 的主要区别是？",
+  "options": [
+   [
+    "A",
+    "SARSA 是 off-policy"
+   ],
+   [
+    "B",
+    "SARSA 用\"实际采取的下一个动作\"更新(on-policy)，Q-learning 用 max(off-policy)"
+   ],
+   [
+    "C",
+    "两者完全相同"
+   ],
+   [
+    "D",
+    "SARSA 不基于 TD"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "SARSA(s,a,r,s',a') 跟着真实行为走，更\"保守\"。"
+ },
+ {
+  "id": "RL-L1-12",
+  "source": "方向",
+  "board": "🎯 强化学习 (RL) 基础",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "on-policy 与 off-policy 的根本区别是？",
+  "options": [
+   [
+    "A",
+    "on-policy 用\"当前正在优化的策略\"产生的数据来更新它；off-policy 可用其他(行为)策略产生的数据"
+   ],
+   [
+    "B",
+    "on-policy 一定更快"
+   ],
+   [
+    "C",
+    "off-policy 不需要奖励信号"
+   ],
+   [
+    "D",
+    "二者没有本质区别"
+   ]
+  ],
+  "correct": [
+   "A"
+  ],
+  "answer": "A",
+  "explain": "区别在于\"更新所用数据是否来自被优化的那个策略\"。"
+ },
+ {
+  "id": "RL-L1-13",
+  "source": "方向",
+  "board": "🎯 强化学习 (RL) 基础",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "策略梯度(Policy Gradient)方法直接优化的是？",
+  "options": [
+   [
+    "A",
+    "价值函数"
+   ],
+   [
+    "B",
+    "参数化的策略本身（对策略参数做梯度上升以最大化期望回报）"
+   ],
+   [
+    "C",
+    "环境转移模型"
+   ],
+   [
+    "D",
+    "奖励函数的形状"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "不经过价值表，直接对 π_θ 求梯度（REINFORCE 是最基础形式）。"
+ },
+ {
+  "id": "RL-L1-14",
+  "source": "方向",
+  "board": "🎯 强化学习 (RL) 基础",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "优势函数 A(s,a) 通常定义为？",
+  "options": [
+   [
+    "A",
+    "Q(s,a) − V(s)"
+   ],
+   [
+    "B",
+    "V(s) − Q(s,a)"
+   ],
+   [
+    "C",
+    "r + γV(s')"
+   ],
+   [
+    "D",
+    "Σ_a Q(s,a)"
+   ]
+  ],
+  "correct": [
+   "A"
+  ],
+  "answer": "A",
+  "explain": "优势 = 该动作比\"该状态平均水平\"好多少，用它降低策略梯度方差。"
+ },
+ {
+  "id": "RL-L1-15",
+  "source": "方向",
+  "board": "🎯 强化学习 (RL) 基础",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "Actor-Critic 中 Actor 与 Critic 各自负责？",
+  "options": [
+   [
+    "A",
+    "Actor 估值、Critic 选动作"
+   ],
+   [
+    "B",
+    "Actor 输出策略(选动作)，Critic 估计价值(评估并指导 Actor 更新)"
+   ],
+   [
+    "C",
+    "两者都选动作"
+   ],
+   [
+    "D",
+    "两者都只估值"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "Actor 演员(出动作)、Critic 评论家(给价值反馈)，结合了策略梯度与价值方法。"
+ },
+ {
+  "id": "RL-L1-16",
+  "source": "方向",
+  "board": "🎯 强化学习 (RL) 基础",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "DQN 中\"经验回放(experience replay)\"的主要作用是？",
+  "options": [
+   [
+    "A",
+    "加密训练数据"
+   ],
+   [
+    "B",
+    "存历史转移样本并随机采样，打破样本时间相关性、提升稳定性与样本效率"
+   ],
+   [
+    "C",
+    "扩大动作空间"
+   ],
+   [
+    "D",
+    "替代奖励函数"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "回放池 + 随机采样让数据更接近 i.i.d.，稳定深度网络训练。"
+ },
+ {
+  "id": "RL-L1-17",
+  "source": "方向",
+  "board": "🎯 强化学习 (RL) 基础",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "PPO 用什么方式约束策略更新幅度、提升稳定性？",
+  "options": [
+   [
+    "A",
+    "大幅增大学习率"
+   ],
+   [
+    "B",
+    "用裁剪(clip)的目标限制新旧策略概率比，避免一步更新过大"
+   ],
+   [
+    "C",
+    "去掉优势函数"
+   ],
+   [
+    "D",
+    "完全不用梯度"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "PPO 的 clipped surrogate objective 把策略比 ratio 限在 [1−ε,1+ε]，简单稳定。"
+ },
+ {
+  "id": "RL-L1-18",
+  "source": "方向",
+  "board": "🎯 强化学习 (RL) 基础",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "model-based 与 model-free RL 的区别是？",
+  "options": [
+   [
+    "A",
+    "model-based 学习/利用环境的转移与奖励模型来做规划；model-free 直接从交互中学价值或策略"
+   ],
+   [
+    "B",
+    "model-free 一定更准确"
+   ],
+   [
+    "C",
+    "model-based 不需要奖励"
+   ],
+   [
+    "D",
+    "两者没有区别"
+   ]
+  ],
+  "correct": [
+   "A"
+  ],
+  "answer": "A",
+  "explain": "有没有\"显式环境模型并用它规划\"是分水岭。"
+ },
+ {
+  "id": "RL-L1-19",
+  "source": "方向",
+  "board": "🎯 强化学习 (RL) 基础",
+  "sub": "L1 基础",
+  "type": "multi",
+  "stem": "**[RL-L1-19]** 关于价值函数与贝尔曼方程，正确的是？",
+  "options": [
+   [
+    "A",
+    "V 和 Q 各自都满足对应的贝尔曼方程"
+   ],
+   [
+    "B",
+    "最优价值函数满足贝尔曼最优方程(含 max)"
+   ],
+   [
+    "C",
+    "贝尔曼方程体现价值的递归/自举结构"
+   ],
+   [
+    "D",
+    "折扣因子 γ 通常取值范围是 [0,1]"
+   ]
+  ],
+  "correct": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "answer": "ABCD",
+  "explain": "RL 价值理论的几条基本事实。"
+ },
+ {
+  "id": "RL-L1-20",
+  "source": "方向",
+  "board": "🎯 强化学习 (RL) 基础",
+  "sub": "L1 基础",
+  "type": "multi",
+  "stem": "**[RL-L1-20]** 下列属于 model-free 方法的有？",
+  "options": [
+   [
+    "A",
+    "Q-learning"
+   ],
+   [
+    "B",
+    "SARSA"
+   ],
+   [
+    "C",
+    "REINFORCE"
+   ],
+   [
+    "D",
+    "PPO"
+   ]
+  ],
+  "correct": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "answer": "ABCD",
+  "explain": "都不依赖显式环境模型（值方法 + 策略梯度方法）。"
+ },
+ {
+  "id": "PT-L1-01",
+  "source": "方向",
+  "board": "🎯 后训练 / RL 对齐",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "预训练与后训练(SFT/RLHF)的主要区别？",
+  "options": [
+   [
+    "A",
+    "预训练有监督、后训练无监督"
+   ],
+   [
+    "B",
+    "预训练自监督学语言规律，后训练用标注/偏好让模型对齐人类意图"
+   ],
+   [
+    "C",
+    "完全相同"
+   ],
+   [
+    "D",
+    "后训练不需数据"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "预训练学\"会说话\"，后训练学\"按人类期望说话\"。"
+ },
+ {
+  "id": "PT-L1-02",
+  "source": "方向",
+  "board": "🎯 后训练 / RL 对齐",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "SFT(监督微调)用的数据形式通常是？",
+  "options": [
+   [
+    "A",
+    "纯文本"
+   ],
+   [
+    "B",
+    "(指令, 期望回答) 配对数据"
+   ],
+   [
+    "C",
+    "图像"
+   ],
+   [
+    "D",
+    "偏好排序"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "SFT = 在指令-回答对上做监督学习。"
+ },
+ {
+  "id": "PT-L1-03",
+  "source": "方向",
+  "board": "🎯 后训练 / RL 对齐",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "RLHF 经典三阶段的顺序是？",
+  "options": [
+   [
+    "A",
+    "RM → SFT → RL"
+   ],
+   [
+    "B",
+    "SFT → 训练奖励模型(RM) → 用 RL(如 PPO)优化策略"
+   ],
+   [
+    "C",
+    "RL → SFT → RM"
+   ],
+   [
+    "D",
+    "只有 SFT"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "SFT 冷启动 → 训 RM → PPO 对齐。"
+ },
+ {
+  "id": "PT-L1-04",
+  "source": "方向",
+  "board": "🎯 后训练 / RL 对齐",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "RLHF 中 Reward Model(奖励模型)的作用是？",
+  "options": [
+   [
+    "A",
+    "生成文本"
+   ],
+   [
+    "B",
+    "把人类偏好转化为可优化的标量奖励信号"
+   ],
+   [
+    "C",
+    "加速推理"
+   ],
+   [
+    "D",
+    "压缩模型"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "RM 是\"人类偏好的可微代理\"。"
+ },
+ {
+  "id": "PT-L1-05",
+  "source": "方向",
+  "board": "🎯 后训练 / RL 对齐",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "RLHF/PPO 里为什么要加 KL 散度惩罚(约束与参考策略的距离)？",
+  "options": [
+   [
+    "A",
+    "加速训练"
+   ],
+   [
+    "B",
+    "防止策略为刷高 reward 过度偏离原模型、损坏语言能力(reward hacking)"
+   ],
+   [
+    "C",
+    "省显存"
+   ],
+   [
+    "D",
+    "增大词表"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "KL 约束是防止\"奖励黑客\"与策略崩坏的关键。"
+ },
+ {
+  "id": "PT-L1-06",
+  "source": "方向",
+  "board": "🎯 后训练 / RL 对齐",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "Reward Model 通常如何训练？",
+  "options": [
+   [
+    "A",
+    "回归绝对分数"
+   ],
+   [
+    "B",
+    "用成对偏好数据(A 比 B 好)训练，让更优回答得更高分"
+   ],
+   [
+    "C",
+    "无监督聚类"
+   ],
+   [
+    "D",
+    "随机初始化即用"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "偏好对 + Bradley-Terry 类损失。"
+ },
+ {
+  "id": "PT-L1-07",
+  "source": "方向",
+  "board": "🎯 后训练 / RL 对齐",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "强化学习的基本要素(MDP)**不**包括下列哪项？",
+  "options": [
+   [
+    "A",
+    "状态(State)"
+   ],
+   [
+    "B",
+    "动作(Action)"
+   ],
+   [
+    "C",
+    "奖励(Reward)"
+   ],
+   [
+    "D",
+    "词表(Vocabulary)"
+   ]
+  ],
+  "correct": [
+   "D"
+  ],
+  "answer": "D",
+  "explain": "MDP = 状态/动作/转移/奖励/折扣，词表与之无关。"
+ },
+ {
+  "id": "PT-L1-08",
+  "source": "方向",
+  "board": "🎯 后训练 / RL 对齐",
+  "sub": "L1 基础",
+  "type": "multi",
+  "stem": "**[PT-L1-08]** 下列属于后训练/对齐方法的有？",
+  "options": [
+   [
+    "A",
+    "SFT"
+   ],
+   [
+    "B",
+    "RLHF(PPO)"
+   ],
+   [
+    "C",
+    "DPO"
+   ],
+   [
+    "D",
+    "GRPO"
+   ]
+  ],
+  "correct": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "answer": "ABCD",
+  "explain": "都是常见对齐/后训练方法。"
+ },
+ {
+  "id": "PT-L1-09",
+  "source": "方向",
+  "board": "🎯 后训练 / RL 对齐",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "DPO 相比经典 RLHF(PPO) 的最大特点？",
+  "options": [
+   [
+    "A",
+    "仍需单独训 reward model 并跑在线 RL"
+   ],
+   [
+    "B",
+    "直接用偏好数据优化策略，跳过显式奖励模型与在线 RL，更简单稳定"
+   ],
+   [
+    "C",
+    "不用偏好数据"
+   ],
+   [
+    "D",
+    "只能用于预训练"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "DPO 把偏好对齐转成一个简单的分类式损失，省掉 RM + 在线采样。"
+ },
+ {
+  "id": "PT-L1-10",
+  "source": "方向",
+  "board": "🎯 后训练 / RL 对齐",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "策略梯度方法优化的目标大致是？",
+  "options": [
+   [
+    "A",
+    "最小化交叉熵"
+   ],
+   [
+    "B",
+    "最大化期望累积奖励"
+   ],
+   [
+    "C",
+    "最大化 KL 散度"
+   ],
+   [
+    "D",
+    "最小化参数量"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "RL 的目标是最大化期望回报。"
+ },
+ {
+  "id": "PT-L1-11",
+  "source": "方向",
+  "board": "🎯 后训练 / RL 对齐",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "指令微调(instruction tuning)的主要目的是？",
+  "options": [
+   [
+    "A",
+    "压缩模型"
+   ],
+   [
+    "B",
+    "让模型学会理解并遵循各类指令，提升指令遵循与泛化"
+   ],
+   [
+    "C",
+    "加速推理"
+   ],
+   [
+    "D",
+    "扩大词表"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "用多样指令-回答数据，让模型\"听懂话、照做\"。"
+ },
+ {
+  "id": "PT-L1-12",
+  "source": "方向",
+  "board": "🎯 后训练 / RL 对齐",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "微调中的\"灾难性遗忘\"指？",
+  "options": [
+   [
+    "A",
+    "显存溢出"
+   ],
+   [
+    "B",
+    "学新任务/数据时把原有能力或知识丢失退化"
+   ],
+   [
+    "C",
+    "梯度爆炸"
+   ],
+   [
+    "D",
+    "训练数据泄露"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "过度微调会冲掉旧能力，需数据混合/正则等缓解。"
+ },
+ {
+  "id": "PT-L1-13",
+  "source": "方向",
+  "board": "🎯 后训练 / RL 对齐",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "RLAIF 与 RLHF 的主要区别是？",
+  "options": [
+   [
+    "A",
+    "完全相同"
+   ],
+   [
+    "B",
+    "RLAIF 用 AI 模型生成偏好/反馈，替代部分人类标注"
+   ],
+   [
+    "C",
+    "RLAIF 不用强化学习"
+   ],
+   [
+    "D",
+    "RLAIF 只做 SFT"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "AI Feedback 代替人类反馈，降标注成本、易扩展。"
+ },
+ {
+  "id": "PT-L1-14",
+  "source": "方向",
+  "board": "🎯 后训练 / RL 对齐",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "GRPO 相比 PPO 的一个直觉特点是？",
+  "options": [
+   [
+    "A",
+    "必须再训一个价值网络(critic)"
+   ],
+   [
+    "B",
+    "用一组采样回答的组内相对优势，省去显式价值网络"
+   ],
+   [
+    "C",
+    "不需要奖励信号"
+   ],
+   [
+    "D",
+    "只能离线训练"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "GRPO 用\"组内相对好坏\"估计优势，免 critic、更省资源(DeepSeek 用之)。"
+ },
+ {
+  "id": "PT-L1-15",
+  "source": "方向",
+  "board": "🎯 后训练 / RL 对齐",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "偏好数据(preference data)通常是什么形式？",
+  "options": [
+   [
+    "A",
+    "(指令, 标准回答)"
+   ],
+   [
+    "B",
+    "(同一指令的两个回答, 标注哪个更好)的成对比较"
+   ],
+   [
+    "C",
+    "纯图像"
+   ],
+   [
+    "D",
+    "无标注网页文本"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "成对偏好(chosen/rejected)是 RM 和 DPO 的训练食材。"
+ },
+ {
+  "id": "PT-L1-16",
+  "source": "方向",
+  "board": "🎯 后训练 / RL 对齐",
+  "sub": "L1 基础",
+  "type": "multi",
+  "stem": "**[PT-L1-16]** 大模型后训练/对齐常见的阶段或方法包括？",
+  "options": [
+   [
+    "A",
+    "SFT 指令微调"
+   ],
+   [
+    "B",
+    "奖励模型(RM)训练"
+   ],
+   [
+    "C",
+    "RLHF(PPO)/DPO 等对齐"
+   ],
+   [
+    "D",
+    "数据配比与质量筛选"
+   ]
+  ],
+  "correct": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "answer": "ABCD",
+  "explain": "数据→SFT→RM→RL/DPO，外加数据工程，是后训练全链路。"
+ },
+ {
+  "id": "PT-L1-17",
+  "source": "方向",
+  "board": "🎯 后训练 / RL 对齐",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "\"对齐税(alignment tax)\"指？",
+  "options": [
+   [
+    "A",
+    "训练的电费"
+   ],
+   [
+    "B",
+    "对齐(更安全/更听话)有时以牺牲部分原始能力为代价的现象"
+   ],
+   [
+    "C",
+    "数据标注费"
+   ],
+   [
+    "D",
+    "API 费用"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "对齐与能力之间常存在权衡，需尽量减小这种损失。"
+ },
+ {
+  "id": "ARL-L1-01",
+  "source": "方向",
+  "board": "🎯 Agentic RL",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "Agentic RL 大致指什么？",
+  "options": [
+   [
+    "A",
+    "用规则手写 Agent"
+   ],
+   [
+    "B",
+    "用强化学习训练/优化智能体，让其在与环境交互中学会更好地规划、调用工具、完成长程任务"
+   ],
+   [
+    "C",
+    "只做 SFT"
+   ],
+   [
+    "D",
+    "纯监督学习"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "把 Agent 的决策过程当作 RL 问题来端到端优化。"
+ },
+ {
+  "id": "ARL-L1-02",
+  "source": "方向",
+  "board": "🎯 Agentic RL",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "在 Agent 场景里，强化学习的\"动作(action)\"常对应？",
+  "options": [
+   [
+    "A",
+    "改权重"
+   ],
+   [
+    "B",
+    "一步决策，如调用某个工具 / 生成某个子步骤"
+   ],
+   [
+    "C",
+    "渲染画面"
+   ],
+   [
+    "D",
+    "量化模型"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "工具调用、子步骤选择都可建模为动作。"
+ },
+ {
+  "id": "ARL-L1-03",
+  "source": "方向",
+  "board": "🎯 Agentic RL",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "\"稀疏奖励(sparse reward)\"在长程 Agent 任务中的问题是？",
+  "options": [
+   [
+    "A",
+    "奖励太多"
+   ],
+   [
+    "B",
+    "只有任务最终成败才有奖励，中间步骤无信号，难以学习与信用分配"
+   ],
+   [
+    "C",
+    "奖励恒为负"
+   ],
+   [
+    "D",
+    "不影响训练"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "长程任务奖励稀疏，是 Agentic RL 的核心难点之一。"
+ },
+ {
+  "id": "ARL-L1-04",
+  "source": "方向",
+  "board": "🎯 Agentic RL",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "\"信用分配(credit assignment)\"问题指？",
+  "options": [
+   [
+    "A",
+    "分配 GPU"
+   ],
+   [
+    "B",
+    "一条长轨迹成功/失败后，难判断是哪些中间动作起了关键作用"
+   ],
+   [
+    "C",
+    "分配预算"
+   ],
+   [
+    "D",
+    "分配数据"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "把最终回报合理归因到中间动作。"
+ },
+ {
+  "id": "ARL-L1-05",
+  "source": "方向",
+  "board": "🎯 Agentic RL",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "一条 Agent 与环境交互的完整序列(状态-动作-奖励…)称为？",
+  "options": [
+   [
+    "A",
+    "轨迹(trajectory / rollout)"
+   ],
+   [
+    "B",
+    "张量"
+   ],
+   [
+    "C",
+    "批次"
+   ],
+   [
+    "D",
+    "词元"
+   ]
+  ],
+  "correct": [
+   "A"
+  ],
+  "answer": "A",
+  "explain": "trajectory/rollout 是 RL 的基本数据单位。"
+ },
+ {
+  "id": "ARL-L1-06",
+  "source": "方向",
+  "board": "🎯 Agentic RL",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "\"奖励塑形(reward shaping)\"的目的是？",
+  "options": [
+   [
+    "A",
+    "改模型结构"
+   ],
+   [
+    "B",
+    "设计/添加中间(辅助)奖励信号，引导 Agent 更快学到期望行为，缓解稀疏奖励"
+   ],
+   [
+    "C",
+    "减少动作空间"
+   ],
+   [
+    "D",
+    "加密"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "用中间奖励引导，是缓解稀疏奖励的常用手段。"
+ },
+ {
+  "id": "ARL-L1-07",
+  "source": "方向",
+  "board": "🎯 Agentic RL",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "把工具调用建模成 RL 动作后，为何能\"端到端\"优化 Agent？",
+  "options": [
+   [
+    "A",
+    "不能"
+   ],
+   [
+    "B",
+    "因为可用任务最终奖励反传/优化整条决策链（包括何时调用哪个工具）"
+   ],
+   [
+    "C",
+    "因为工具免费"
+   ],
+   [
+    "D",
+    "因为不需要奖励"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "端到端 = 整条 rollout 用回报优化策略。"
+ },
+ {
+  "id": "ARL-L1-08",
+  "source": "方向",
+  "board": "🎯 Agentic RL",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "探索(exploration)与利用(exploitation)的权衡指？",
+  "options": [
+   [
+    "A",
+    "探索新动作以发现更优策略 vs 利用已知好动作获取回报，二者需平衡"
+   ],
+   [
+    "B",
+    "探索数据 vs 利用显存"
+   ],
+   [
+    "C",
+    "二者无关"
+   ],
+   [
+    "D",
+    "只需探索"
+   ]
+  ],
+  "correct": [
+   "A"
+  ],
+  "answer": "A",
+  "explain": "探索-利用平衡是 RL 的根本权衡。"
+ },
+ {
+  "id": "ARL-L1-09",
+  "source": "方向",
+  "board": "🎯 Agentic RL",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "把 RLHF 看成强化学习，其中\"动作\"和\"奖励\"大致对应？",
+  "options": [
+   [
+    "A",
+    "动作=改权重，奖励=loss"
+   ],
+   [
+    "B",
+    "动作=生成下一个 token/回答，奖励=奖励模型给的偏好分"
+   ],
+   [
+    "C",
+    "二者无对应"
+   ],
+   [
+    "D",
+    "动作=渲染画面"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "语言生成=逐 token 决策，RM 分数=奖励信号。"
+ },
+ {
+  "id": "ARL-L1-10",
+  "source": "方向",
+  "board": "🎯 Agentic RL",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "\"过程奖励(process reward)\"与\"结果奖励(outcome reward)\"的区别？",
+  "options": [
+   [
+    "A",
+    "没有区别"
+   ],
+   [
+    "B",
+    "过程奖励对中间步骤/推理给信号，结果奖励只看最终是否正确"
+   ],
+   [
+    "C",
+    "过程奖励只看最终结果"
+   ],
+   [
+    "D",
+    "两者都不给奖励"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "过程奖励(PRM)信号更密、利于长程推理；结果奖励(ORM)稀疏但客观。"
+ },
+ {
+  "id": "ARL-L1-11",
+  "source": "方向",
+  "board": "🎯 Agentic RL",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "长程 Agent 任务为什么比单步对齐更难训练？",
+  "options": [
+   [
+    "A",
+    "其实不难"
+   ],
+   [
+    "B",
+    "奖励稀疏、信用分配难、轨迹长方差大、错误会沿途累积"
+   ],
+   [
+    "C",
+    "因为不用奖励"
+   ],
+   [
+    "D",
+    "因为没有动作"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "长程=稀疏+信用分配+高方差+误差累积，四难叠加。"
+ },
+ {
+  "id": "ARL-L1-12",
+  "source": "方向",
+  "board": "🎯 Agentic RL",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "用\"可执行/可验证的奖励\"(如代码能否通过测试)训练 Agent 的好处是？",
+  "options": [
+   [
+    "A",
+    "没有好处"
+   ],
+   [
+    "B",
+    "奖励客观、可自动大规模获取，减少人工标注"
+   ],
+   [
+    "C",
+    "必然过拟合"
+   ],
+   [
+    "D",
+    "无法用于代码任务"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "verifiable reward 让 RL 可自动化扩展(Code/数学 RL 的关键)。"
+ },
+ {
+  "id": "ARL-L1-13",
+  "source": "方向",
+  "board": "🎯 Agentic RL",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "用 RL 训练 GUI/Browser Agent 时，\"动作空间\"通常是？",
+  "options": [
+   [
+    "A",
+    "修改模型权重"
+   ],
+   [
+    "B",
+    "点击、输入、滚动等界面操作"
+   ],
+   [
+    "C",
+    "量化等级"
+   ],
+   [
+    "D",
+    "词表条目"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "GUI Agent 的动作=界面操作，环境=页面/系统状态。"
+ },
+ {
+  "id": "ARL-L1-14",
+  "source": "方向",
+  "board": "🎯 Agentic RL",
+  "sub": "L1 基础",
+  "type": "multi",
+  "stem": "**[ARL-L1-14]** 缓解长程\"稀疏奖励\"的常见手段有？",
+  "options": [
+   [
+    "A",
+    "奖励塑形/中间奖励"
+   ],
+   [
+    "B",
+    "过程奖励(step-level)"
+   ],
+   [
+    "C",
+    "课程学习由易到难"
+   ],
+   [
+    "D",
+    "模仿学习/示范预热"
+   ]
+  ],
+  "correct": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "answer": "ABCD",
+  "explain": "加密奖励信号 + 课程 + 示范，都是对抗稀疏奖励的常用招。"
+ },
+ {
+  "id": "ARL-L1-15",
+  "source": "方向",
+  "board": "🎯 Agentic RL",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "在线(online)与离线(offline) RL 在 Agent 场景的区别是？",
+  "options": [
+   [
+    "A",
+    "没区别"
+   ],
+   [
+    "B",
+    "在线边交互边学习；离线只用已有静态数据集学习、不与环境交互"
+   ],
+   [
+    "C",
+    "离线更实时"
+   ],
+   [
+    "D",
+    "在线不需要奖励"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "离线 RL 适合交互昂贵/有风险的场景，但有分布偏移挑战。"
+ },
+ {
+  "id": "MM-L1-01",
+  "source": "方向",
+  "board": "🎯 多模态",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "主流多模态大模型(如 LLaVA)的典型架构是？",
+  "options": [
+   [
+    "A",
+    "纯文本"
+   ],
+   [
+    "B",
+    "视觉编码器 + 连接器(Projector) + LLM"
+   ],
+   [
+    "C",
+    "只有扩散模型"
+   ],
+   [
+    "D",
+    "只有 CNN"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "视觉编码器抽特征 → 连接器对齐 → 喂给 LLM。"
+ },
+ {
+  "id": "MM-L1-02",
+  "source": "方向",
+  "board": "🎯 多模态",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "CLIP 的核心训练方式是？",
+  "options": [
+   [
+    "A",
+    "监督分类"
+   ],
+   [
+    "B",
+    "图文对比学习(拉近匹配图文、拉开不匹配)"
+   ],
+   [
+    "C",
+    "扩散去噪"
+   ],
+   [
+    "D",
+    "强化学习"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "对比学习对齐图文表示。"
+ },
+ {
+  "id": "MM-L1-03",
+  "source": "方向",
+  "board": "🎯 多模态",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "多模态里的\"连接器(Connector，如 MLP / Q-Former)\"作用是？",
+  "options": [
+   [
+    "A",
+    "渲染"
+   ],
+   [
+    "B",
+    "把视觉特征映射/对齐到 LLM 的词嵌入空间"
+   ],
+   [
+    "C",
+    "量化"
+   ],
+   [
+    "D",
+    "分词"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "连接器是视觉与语言之间的桥。"
+ },
+ {
+  "id": "MM-L1-04",
+  "source": "方向",
+  "board": "🎯 多模态",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "视觉编码器常用的主干是？",
+  "options": [
+   [
+    "A",
+    "RNN"
+   ],
+   [
+    "B",
+    "ViT(Vision Transformer)"
+   ],
+   [
+    "C",
+    "决策树"
+   ],
+   [
+    "D",
+    "SVM"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "ViT 是当前主流视觉主干（CLIP-ViT 等）。"
+ },
+ {
+  "id": "MM-L1-05",
+  "source": "方向",
+  "board": "🎯 多模态",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "图像生成主流采用的生成范式是？",
+  "options": [
+   [
+    "A",
+    "扩散模型(Diffusion)"
+   ],
+   [
+    "B",
+    "决策树"
+   ],
+   [
+    "C",
+    "KNN"
+   ],
+   [
+    "D",
+    "线性回归"
+   ]
+  ],
+  "correct": [
+   "A"
+  ],
+  "answer": "A",
+  "explain": "扩散模型是当前图像/视频生成主流。"
+ },
+ {
+  "id": "MM-L1-06",
+  "source": "方向",
+  "board": "🎯 多模态",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "\"统一理解与生成\"指多模态模型？",
+  "options": [
+   [
+    "A",
+    "只能理解"
+   ],
+   [
+    "B",
+    "同一模型既能理解(看图答题)又能生成(文生图)"
+   ],
+   [
+    "C",
+    "只能生成"
+   ],
+   [
+    "D",
+    "不依赖 LLM"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "统一建模是当前前沿（理解+生成一体）。"
+ },
+ {
+  "id": "MM-L1-07",
+  "source": "方向",
+  "board": "🎯 多模态",
+  "sub": "L1 基础",
+  "type": "multi",
+  "stem": "**[MM-L1-07]** 多模态对齐/连接的常见形式有哪些？",
+  "options": [
+   [
+    "A",
+    "线性投影"
+   ],
+   [
+    "B",
+    "MLP"
+   ],
+   [
+    "C",
+    "Q-Former"
+   ],
+   [
+    "D",
+    "Cross-Attention"
+   ]
+  ],
+  "correct": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "answer": "ABCD",
+  "explain": "这些都是把视觉接入 LLM 的常见连接方式。"
+ },
+ {
+  "id": "MM-L1-08",
+  "source": "方向",
+  "board": "🎯 多模态",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "ViT 把图像送入 Transformer 的方式是？",
+  "options": [
+   [
+    "A",
+    "整张图当一个 token"
+   ],
+   [
+    "B",
+    "切成若干 patch，每个 patch 线性嵌入成一个 token"
+   ],
+   [
+    "C",
+    "按单个像素逐个输入"
+   ],
+   [
+    "D",
+    "不做任何分块"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "patch 化是 ViT 的核心：图像→patch 序列→Transformer。"
+ },
+ {
+  "id": "MM-L1-09",
+  "source": "方向",
+  "board": "🎯 多模态",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "扩散模型生成图像的基本过程(直觉)是？",
+  "options": [
+   [
+    "A",
+    "一步直接输出"
+   ],
+   [
+    "B",
+    "从随机噪声出发，逐步去噪还原出图像"
+   ],
+   [
+    "C",
+    "从库里检索拼接"
+   ],
+   [
+    "D",
+    "按规则手绘"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "加噪训练、去噪生成；多步迭代是其代价(也是少步蒸馏的动机)。"
+ },
+ {
+  "id": "MM-L1-10",
+  "source": "方向",
+  "board": "🎯 多模态",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "训练好的 CLIP 做零样本分类的方式是？",
+  "options": [
+   [
+    "A",
+    "再训练一个分类头"
+   ],
+   [
+    "B",
+    "计算图像与各候选类别文本的相似度，取最高者"
+   ],
+   [
+    "C",
+    "用 KNN 投票"
+   ],
+   [
+    "D",
+    "用决策树"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "把类别写成文本，比图文相似度即可零样本分类。"
+ },
+ {
+  "id": "MM-L1-11",
+  "source": "方向",
+  "board": "🎯 多模态",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "多模态里的\"模态对齐\"指？",
+  "options": [
+   [
+    "A",
+    "对齐帧率"
+   ],
+   [
+    "B",
+    "让不同模态(图像/文本)的表示落到可比较、可融合的空间"
+   ],
+   [
+    "C",
+    "对齐显存"
+   ],
+   [
+    "D",
+    "对齐网络带宽"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "对齐=把图与文映射到同一/可交互的语义空间。"
+ },
+ {
+  "id": "MM-L1-12",
+  "source": "方向",
+  "board": "🎯 多模态",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "视频生成相比图像生成多出的核心挑战是？",
+  "options": [
+   [
+    "A",
+    "没有区别"
+   ],
+   [
+    "B",
+    "时间维度上的帧间连贯性/一致性"
+   ],
+   [
+    "C",
+    "仅仅是分辨率更高"
+   ],
+   [
+    "D",
+    "不需要扩散"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "视频要保证时序连贯，难度高于单帧。"
+ },
+ {
+  "id": "MM-L1-13",
+  "source": "方向",
+  "board": "🎯 多模态",
+  "sub": "L1 基础",
+  "type": "multi",
+  "stem": "**[MM-L1-13]** 评测多模态大模型常见的维度有？",
+  "options": [
+   [
+    "A",
+    "视觉问答准确率"
+   ],
+   [
+    "B",
+    "图文对齐/一致性"
+   ],
+   [
+    "C",
+    "生成质量(保真度/美学)"
+   ],
+   [
+    "D",
+    "幻觉(看图说不存在的东西)"
+   ]
+  ],
+  "correct": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "answer": "ABCD",
+  "explain": "理解(VQA/对齐)、生成(质量)、可靠性(幻觉)多维度。"
+ },
+ {
+  "id": "MM-L1-14",
+  "source": "方向",
+  "board": "🎯 多模态",
+  "sub": "L1 基础",
+  "type": "single",
+  "stem": "文生图里 ControlNet 这类方法的作用是？",
+  "options": [
+   [
+    "A",
+    "加速训练"
+   ],
+   [
+    "B",
+    "给扩散生成加额外条件控制(如边缘/姿态/深度图)，让生成更可控"
+   ],
+   [
+    "C",
+    "压缩图像"
+   ],
+   [
+    "D",
+    "做评测"
+   ]
+  ],
+  "correct": [
+   "B"
+  ],
+  "answer": "B",
+  "explain": "在扩散基础上加可控条件，是可控生成的代表。"
+ },
+ {
+  "id": "MM-L1-15",
+  "source": "方向",
+  "board": "🎯 多模态",
+  "sub": "L1 基础",
+  "type": "multi",
+  "stem": "**[MM-L1-15]** 下列属于多模态大模型典型能力/任务的有？",
+  "options": [
+   [
+    "A",
+    "看图问答(VQA)"
+   ],
+   [
+    "B",
+    "图文检索"
+   ],
+   [
+    "C",
+    "图像描述(captioning)"
+   ],
+   [
+    "D",
+    "文生图"
+   ]
+  ],
+  "correct": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "answer": "ABCD",
+  "explain": "理解(VQA/检索/描述) + 生成(文生图)，多模态的常见任务谱。"
  }
 ];
 window.CODING = [
  {
   "id": "4/15-21",
+  "source": "真题",
   "board": "编程真题",
   "name": "小红的云服务器带宽预测模型",
   "kp": "手写 AdamW",
@@ -4785,6 +8082,7 @@ window.CODING = [
  },
  {
   "id": "4/08-21",
+  "source": "真题",
   "board": "编程真题",
   "name": "小红的语言模型推理耗时预测",
   "kp": "手写 BGD + Min-Max 归一化 + 权重还原",
@@ -4794,6 +8092,7 @@ window.CODING = [
  },
  {
   "id": "3/04-22",
+  "source": "真题",
   "board": "编程真题",
   "name": "多项式岭回归",
   "kp": "手写二阶多项式岭回归（矩阵求解）",
@@ -4803,6 +8102,7 @@ window.CODING = [
  },
  {
   "id": "4/08-22",
+  "source": "真题",
   "board": "编程真题",
   "name": "小红的 AI 配送聚类优化",
   "kp": "手写 K-Means + 几何耗时",
@@ -4812,6 +8112,7 @@ window.CODING = [
  },
  {
   "id": "3/04-21",
+  "source": "真题",
   "board": "编程真题",
   "name": "用户分群",
   "kp": "手写 K-Means（3 维）",
@@ -4821,6 +8122,7 @@ window.CODING = [
  },
  {
   "id": "3/14-22",
+  "source": "真题",
   "board": "编程真题",
   "name": "小红的智能语音分类器",
   "kp": "手写 KNN",
@@ -4830,6 +8132,7 @@ window.CODING = [
  },
  {
   "id": "4/23-22",
+  "source": "真题",
   "board": "编程真题",
   "name": "小红的告警树诊断",
   "kp": "手写 ID3 决策树 + 离散化",
@@ -4839,6 +8142,7 @@ window.CODING = [
  },
  {
   "id": "1/07-21",
+  "source": "真题",
   "board": "编程真题",
   "name": "多分类加权指标计算",
   "kp": "手写加权 Precision / Recall / F1",
@@ -4848,6 +8152,7 @@ window.CODING = [
  },
  {
   "id": "3/14-21",
+  "source": "真题",
   "board": "编程真题",
   "name": "小红的显存清理挑战",
   "kp": "0/1 背包（达标下界）",
@@ -4857,6 +8162,7 @@ window.CODING = [
  },
  {
   "id": "2/04-21",
+  "source": "真题",
   "board": "编程真题",
   "name": "加速优化问题",
   "kp": "约束下最小化（DFS 枚举 / 风险离散化 DP）",
@@ -4866,6 +8172,7 @@ window.CODING = [
  },
  {
   "id": "2/04-22",
+  "source": "真题",
   "board": "编程真题",
   "name": "关闭工位",
   "kp": "选 k 个不相邻元素最小和（打家劫舍变体）",
@@ -4875,6 +8182,7 @@ window.CODING = [
  },
  {
   "id": "1/07-22",
+  "source": "真题",
   "board": "编程真题",
   "name": "RAG 系统最大收益",
   "kp": "带有效期的区间 DP",
@@ -4884,6 +8192,7 @@ window.CODING = [
  },
  {
   "id": "4/15-22",
+  "source": "真题",
   "board": "编程真题",
   "name": "大模型推理 Token 调度",
   "kp": "分糖果贪心（candy）",
@@ -4893,6 +8202,7 @@ window.CODING = [
  },
  {
   "id": "4/22-21",
+  "source": "真题",
   "board": "编程真题",
   "name": "小红的推理树平衡链路",
   "kp": "二叉树向下路径和计数（前缀和）",
@@ -4902,6 +8212,7 @@ window.CODING = [
  },
  {
   "id": "4/22-22",
+  "source": "真题",
   "board": "编程真题",
   "name": "小红的异常流量传播链",
   "kp": "DAG 最长路（节点权 Users）",
@@ -4911,6 +8222,7 @@ window.CODING = [
  },
  {
   "id": "4/23-21",
+  "source": "真题",
   "board": "编程真题",
   "name": "小红的示例检索重排",
   "kp": "MMR 最大边际相关性（贪心模拟）",

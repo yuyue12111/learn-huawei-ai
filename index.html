@@ -44,6 +44,8 @@
   .meta{ display:flex; gap:8px; align-items:center; font-size:12px; color:var(--muted); margin-bottom:10px; flex-wrap:wrap; }
   .tag{ background:#f2f3f5; border-radius:6px; padding:2px 8px; }
   .tag.t{ background:var(--rbg); color:var(--red); }
+  .tag.src{ background:#eef1f5; color:#5a6675; } .tag.src.mj{ background:#e8f0fe; color:#1a56c4; }
+  .tag.src.fx{ background:#eafaef; color:#1aab40; }
   .stem{ font-size:16px; font-weight:500; margin-bottom:14px; white-space:pre-wrap; }
   .opt{ border:1.5px solid var(--line); border-radius:10px; padding:11px 14px; margin-bottom:10px;
         cursor:pointer; display:flex; gap:10px; transition:.12s; font-size:15px; }
@@ -57,6 +59,7 @@
   .reveal{ margin-top:14px; }
   .showbtn{ background:#fff; border:1.5px solid var(--red); color:var(--red); border-radius:10px;
             padding:9px 16px; font-size:14px; cursor:pointer; font-weight:600; }
+  .showbtn.hidebtn{ border-color:var(--line); color:var(--muted); margin-top:10px; }
   .ans{ background:var(--green-bg); border-left:4px solid var(--green); border-radius:0 8px 8px 0;
         padding:11px 14px; margin-top:12px; font-size:14.5px; }
   .ans b{ color:var(--green); }
@@ -89,6 +92,22 @@
   .favrow .s{ font-size:14px; color:#333; flex:1; }
   .favrow .x{ color:#e6a700; font-size:16px; }
   .empty{ text-align:center; color:var(--muted); padding:60px 16px; font-size:15px; line-height:2; }
+  /* 简答 / 主动回忆 + 交卷 + 错题本 */
+  .recall-ta{ width:100%; min-height:88px; border:1.5px solid var(--line); border-radius:10px;
+              padding:11px 13px; font-size:15px; font-family:inherit; line-height:1.6; resize:vertical; margin-bottom:12px; }
+  .recall-ta:focus{ border-color:var(--red); outline:none; }
+  .selfrate{ display:flex; gap:10px; flex-wrap:wrap; margin-top:12px; }
+  .rate{ border:1.5px solid var(--line); border-radius:10px; padding:9px 14px; font-size:14px;
+         cursor:pointer; background:#fff; font-weight:600; }
+  .rate.ok{ border-color:var(--green); color:var(--green); }
+  .rate.no{ border-color:var(--red2); color:var(--red2); }
+  .rate.copy{ border-color:#1a56c4; color:#1a56c4; }
+  .toggle.submit{ border-color:var(--red); color:var(--red); background:var(--rbg); font-weight:600; }
+  .favbtn.wrongbtn{ background:#fdecec; color:var(--red); border-color:#e6a3a3; }
+  #toast{ position:fixed; left:50%; bottom:32px; transform:translateX(-50%) translateY(20px);
+          background:#222; color:#fff; padding:11px 18px; border-radius:10px; font-size:14px;
+          opacity:0; pointer-events:none; transition:.25s; z-index:50; max-width:80%; text-align:center; }
+  #toast.show{ opacity:1; transform:translateX(-50%) translateY(0); }
   .hide{ display:none; }
 </style>
 </head>
@@ -103,6 +122,7 @@
     <p class="hint">数据：8 场华为 AI 岗真题（160 单选 + 16 编程）。选择知识点开始刷题；刷题时可一键显示/隐藏答案。</p>
     <button class="allbtn" onclick="start('all')">📚 全部真题（160 单选）</button>
     <button class="favbtn" onclick="showFavs()">⭐ 我的收藏（<span id="favN">0</span>）</button>
+    <button class="favbtn wrongbtn" onclick="startWrong()">🔁 错题本（<span id="wrongN">0</span>）</button>
     <div id="boards"></div>
   </div>
   <!-- 收藏夹 -->
@@ -111,8 +131,10 @@
   <div id="quiz" class="hide">
     <div class="toolbar">
       <span class="prog" id="prog"></span>
+      <span class="toggle" id="recallToggle" onclick="toggleRecall()">📝 选择</span>
       <span class="toggle" id="randToggle" onclick="toggleRandom()">🔀 顺序</span>
       <span class="toggle" id="ansToggle" onclick="toggleAns()">👁 答案：隐藏</span>
+      <span class="toggle submit" id="submitBtn" onclick="submitQuiz()">📊 交卷</span>
     </div>
     <div id="qbox"></div>
     <div class="nav">
@@ -133,6 +155,11 @@ const shown = {};    // id -> 是否已显示答案
 let favs = new Set(JSON.parse(localStorage.getItem('nk_favs')||'[]'));  // 收藏的题号
 let fromFav = false;                                  // 是否从收藏夹进入刷题
 const subKey = q => q.coding ? '' : (q.sub||'其他');
+let recallMode = localStorage.getItem('nk_recall')==='1';            // 简答/主动回忆模式
+let wrong = new Set(JSON.parse(localStorage.getItem('nk_wrong')||'[]')); // 错题本
+const typed = {};                                                   // 简答输入（本次会话）
+function saveWrong(){ localStorage.setItem('nk_wrong', JSON.stringify([...wrong]));
+  const e=document.getElementById('wrongN'); if(e) e.textContent=wrong.size; }
 function saveFavs(){ localStorage.setItem('nk_favs', JSON.stringify([...favs]));
   const e=document.getElementById('favN'); if(e) e.textContent=favs.size; }
 function toggleFav(id){
@@ -163,6 +190,7 @@ function buildHome(){
     </div></div>`;
   document.getElementById('boards').innerHTML = html;
   document.getElementById('favN').textContent = favs.size;
+  document.getElementById('wrongN').textContent = wrong.size;
 }
 function esc(s){ return String(s).replace(/'/g,"\\'"); }
 
@@ -185,7 +213,7 @@ function openPractice(arr, title, startId, fav){
   document.getElementById('quiz').classList.remove('hide');
   document.getElementById('homeBtn').style.display='';
   document.getElementById('title').textContent = title;
-  syncRandomBtn();
+  syncRandomBtn(); syncRecallBtn();
   render();
 }
 function applyOrder(){ pool = randomMode ? shuffle(basePool.slice()) : basePool.slice(); cur = 0; }
@@ -263,12 +291,14 @@ function startFav(b,s,id){
 // ---------- 显示/隐藏答案 ----------
 function toggleAns(){
   showAll = !showAll;
+  if(!showAll) Object.keys(shown).forEach(k=>delete shown[k]);   // 隐藏=连单题已显示的一并收起
   const t = document.getElementById('ansToggle');
   t.classList.toggle('on', showAll);
   t.textContent = showAll ? '👁 答案：显示' : '👁 答案：隐藏';
   render();
 }
 function showOne(id){ shown[id]=true; render(); }
+function hideOne(id){ delete shown[id]; render(); }
 
 // ---------- 渲染当前题 ----------
 function render(){
@@ -286,9 +316,27 @@ function renderChoice(q){
   const typeLabel = q.type==='multi'?'不定项':q.type==='open'?'计算':'单选';
   const faved = favs.has(q.id);
   let h = `<div class="qcard"><div class="meta"><span class="tag t">${typeLabel}</span>
+      <span class="tag src ${q.source==='面经'?'mj':q.source==='方向'?'fx':''}">${q.source||'真题'}</span>
       <span class="tag">${q.id}</span><span>${q.board} · ${q.sub||''}</span>
       <span class="star ${faved?'on':''}" onclick="toggleFav('${q.id}')">${faved?'★ 已收藏':'☆ 收藏'}</span></div>
       <div class="stem">${esch(q.stem)}</div>`;
+
+  if(recallMode){                       // —— 简答 / 主动回忆：藏选项，先自己写，再对照参考 ——
+    h += `<textarea class="recall-ta" id="ta_${q.id}" placeholder="先自己回忆、写出答案，再看参考 →" oninput="typed['${q.id}']=this.value">${esch(typed[q.id]||'')}</textarea><div class="reveal">`;
+    if(!(showAll||shown[q.id])){
+      h += `<button class="showbtn" onclick="revealRecall('${q.id}')">看参考答案</button>`;
+    } else {
+      const ref = q.options.length ? q.correct.map(k=>{const o=q.options.find(x=>x[0]===k); return o?o[1]:k;}).join('；') : q.answer;
+      h += `<div class="ans"><b>参考答案</b><div class="ex">${esch(ref||q.answer)}</div>${q.explain?`<div class="ex">▸ ${esch(q.explain)}</div>`:''}</div>
+        <div class="selfrate">
+          <button class="rate ok" onclick="rate('${q.id}',true)">✅ 我答对了</button>
+          <button class="rate no" onclick="rate('${q.id}',false)">❌ 没记住</button>
+          <button class="rate copy" onclick="copyForClaude('${q.id}')">📋 复制给 Claude 批改</button>
+        </div>`;
+    }
+    return h + `</div></div>`;
+  }
+
   q.options.forEach(([k,txt])=>{
     let cls='opt', mk='';
     if(reveal){
@@ -305,6 +353,7 @@ function renderChoice(q){
   } else {
     const warn = /存疑|⚠/.test(q.answer+q.explain);
     h += `<div class="ans${warn?' warn':''}"><b>答案：${esch(q.answer)}</b>${q.explain? `<div class="ex">${esch(q.explain)}</div>`:''}</div>`;
+    if(!showAll) h += `<button class="showbtn hidebtn" onclick="hideOne('${q.id}')">隐藏答案</button>`;
   }
   h += `</div></div>`;
   return h;
@@ -313,6 +362,7 @@ function renderCoding(q){
   const reveal = showAll || shown[q.id];
   const faved = favs.has(q.id);
   let h = `<div class="qcard"><div class="meta"><span class="tag t">编程</span>
+      <span class="tag src ${q.source==='面经'?'mj':q.source==='方向'?'fx':''}">${q.source||'真题'}</span>
       <span class="tag">${q.id}</span><span>考点：${q.kp}</span>
       <span class="star ${faved?'on':''}" onclick="toggleFav('${q.id}')">${faved?'★ 已收藏':'☆ 收藏'}</span></div>
       <div class="stem"><b>${esch(q.name)}</b>\n${esch(q.statement)}</div>
@@ -322,6 +372,7 @@ function renderCoding(q){
     if(q.approach) h += `<div class="ans"><b>思路</b><div class="ex">${esch(q.approach)}</div></div>`;
     if(q.code) h += `<pre>${esch(q.code)}</pre>`;
     else h += `<div class="ans warn"><b>参考代码待补</b></div>`;
+    if(!showAll) h += `<button class="showbtn hidebtn" onclick="hideOne('${q.id}')">隐藏</button>`;
   }
   h += `</div></div>`;
   return h;
@@ -343,16 +394,81 @@ function buildSheet(){
   let h='';
   pool.forEach((q,i)=>{
     let cls='c'; if(i===cur) cls+=' cur';
-    if(!q.coding && (showAll||shown[q.id]) && q.correct.length){
-      const sel=[...(picked[q.id]||[])].sort().join('');
-      const cor=[...q.correct].sort().join('');
-      if(picked[q.id]&&picked[q.id].size) cls+= (sel===cor?' ok':' no');
-    } else if(picked[q.id]&&picked[q.id].size) cls+=' done';
+    if(wrong.has(q.id)) cls+=' no';                         // 错题本/没记住 → 红
+    else if(!q.coding && (showAll||shown[q.id]) && q.correct.length && picked[q.id] && picked[q.id].size){
+      const sel=[...picked[q.id]].sort().join(''), cor=[...q.correct].sort().join('');
+      cls+= (sel===cor?' ok':' no');
+    } else if(shown[q.id] || (picked[q.id]&&picked[q.id].size)) cls+=' done';
     h+=`<div class="${cls}" onclick="jump(${i})">${i+1}</div>`;
   });
   document.getElementById('sheet').innerHTML=h;
 }
 function jump(i){ cur=i; render(); window.scrollTo(0,0); }
+
+// ---------- 简答 / 主动回忆 ----------
+function toggleRecall(){
+  recallMode=!recallMode; localStorage.setItem('nk_recall', recallMode?'1':'0');
+  syncRecallBtn(); render();
+}
+function syncRecallBtn(){
+  const t=document.getElementById('recallToggle'); if(!t) return;
+  t.classList.toggle('on', recallMode);
+  t.textContent = recallMode ? '✏️ 简答' : '📝 选择';
+}
+function revealRecall(id){
+  const ta=document.getElementById('ta_'+id); if(ta) typed[id]=ta.value;
+  shown[id]=true; render();
+}
+function rate(id, ok){
+  if(ok) wrong.delete(id); else wrong.add(id);
+  saveWrong();
+  if(cur<pool.length-1){ cur++; render(); window.scrollTo(0,0); } else { render(); toast('这组刷完啦~'); }
+}
+function refOf(q){
+  return (q.options && q.options.length)
+    ? q.correct.map(k=>{const o=q.options.find(x=>x[0]===k); return o?o[1]:k;}).join('；')
+    : q.answer;
+}
+function copyForClaude(id){
+  const q=pool[cur]; const mine=(typed[id]||'').trim()||'（未作答）';
+  const text=`请帮我批改这道题的简答：指出我的答案与参考答案的差距、缺漏与错误，并补充我该记住的关键点。\n\n【题目】${q.stem}\n\n【我的答案】${mine}\n\n【参考答案】${refOf(q)}${q.explain?'\n【解析】'+q.explain:''}`;
+  navigator.clipboard.writeText(text).then(
+    ()=>toast('已复制 ✓ 粘到 Claude 对话即可批改'),
+    ()=>toast('复制失败，请手动选择文本'));
+}
+// ---------- 交卷（选择题判分）----------
+function submitQuiz(){
+  if(recallMode){ toast('简答模式用每题的「会了/没记住」自评即可'); return; }
+  let total=0, done=0, ok=0;
+  pool.forEach(q=>{
+    if(q.coding || !q.correct || !q.correct.length) return;
+    total++;
+    const p=picked[q.id];
+    if(p && p.size){ done++;
+      const sel=[...p].sort().join(''), cor=[...q.correct].sort().join('');
+      if(sel===cor) ok++; else wrong.add(q.id);
+    }
+  });
+  saveWrong();
+  showAll=true;
+  const at=document.getElementById('ansToggle'); if(at){ at.classList.add('on'); at.textContent='👁 答案：显示'; }
+  render();
+  const rate = done? Math.round(ok/done*100):0;
+  toast(`交卷：已答 ${done}/${total}，做对 ${ok}，正确率 ${rate}%${done-ok>0?'　错题已进错题本':''}`);
+}
+// ---------- 错题本 ----------
+function startWrong(){
+  const all=[...CHOICE, ...CODING.map(c=>({...c,coding:true}))];
+  const arr=all.filter(q=>wrong.has(q.id));
+  if(!arr.length){ toast('错题本还是空的~ 做错或自评「没记住」的题会进这里'); return; }
+  openPractice(arr, '🔁 错题本', null, false);
+}
+function toast(msg){
+  let t=document.getElementById('toast');
+  if(!t){ t=document.createElement('div'); t.id='toast'; document.body.appendChild(t); }
+  t.textContent=msg; t.classList.add('show');
+  clearTimeout(window._tt); window._tt=setTimeout(()=>t.classList.remove('show'), 2200);
+}
 
 buildHome();
 </script>
